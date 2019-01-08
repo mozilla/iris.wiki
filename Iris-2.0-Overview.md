@@ -1,0 +1,42 @@
+### Summary:
+
+Iris 2.0 is a significant leap from our 2018 efforts. It will enable faster test writing, scale for the future, and most importantly, position Iris as an open-source testing platform that goes beyond desktop Firefox.
+
+Targeted release in early May, 2019.
+
+### Architecture:
+
+A port to Python 3 allows us to finally be a modern project, and take advantage of the latest Python features. In this port, we can eliminate technical debt from the previous iteration and build a cleaner, better-designed project.
+
+We will rewrite the project to modularize Firefox as a component, setting the stage for extensibility that will allow Iris to be used to automate any desktop application. We will document this feature with an SDK and make the process as simple as possible.
+
+We will replace custom code with standard libraries whenever possible, including adoption of `pytest`, which will attract contributors with previous experience in that test framework. With the use of `pytest`, we will also convert our test library to a simpler format that scales.
+
+We hope to port the `mozdownload` and `mozrunner` libraries to Python 3, which will also help other teams who depend on them.
+
+### Test capabilities:
+
+We will finally make OCR a first-class citizen in Iris 2.0 by taking advantage of Tesseract 4. This is also improved by smarter region handling, which will assist in pattern search as well.
+
+We will enhance core APIs such as `Keyboard` and `Mouse` to support observers.
+
+We would like to load assets directly from the Firefox codebase, to allow dynamic testing that matches the latest build of Firefox. We will load and convert graphical assets, which should minimize work when these assets change. We also would like to load strings, to assist in localization and to avoid the process of manual pattern creation for each locale.
+
+While we support all Tier 1 locales, we may need additional work to support certain RTL text configs with regards to UI layout. We will investigate the problem space and assess the work needed to make RTL builds as easy to test as LTR builds.
+
+
+### Deployment:
+
+A completely new Control Center will present Iris as a polished, professional tool, with a clean and streamlined design.
+
+We will present a solution for running Iris in a batch mode, to trigger sequential runs, ultimately simplifying the process of running update tests.
+
+We will explore better run reporting, via HTML formatting of email reports, and/or dynamic generation of Google docs.
+
+We will research ways to reduce "oranges" or intermittent/false errors, either via technical solutions or process improvements.
+
+
+### Team productivity:
+
+* We will explore further CI solutions by integrating Travis with AWS and/or Docker. We will also research integrating code quality tools such as SonarQube if they can make our work easier and/or more efficient.
+
