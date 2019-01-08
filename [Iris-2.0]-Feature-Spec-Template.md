@@ -16,7 +16,7 @@ Link to the associated Github issue(s).
 Brief, one-sentence synopsis.
 
 ### Use case(s):
-How does one use this feature, and why? What problem are they solving? 
+How does one use this feature, and why? What problem is it solving? 
 
 ### Implementation:
 
