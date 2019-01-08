@@ -1,4 +1,4 @@
-## This is not a real feature. It is just an example using the feature template.
+## This is not a real feature. It is just an example using the feature spec template.
 
 ### Title:
 Command-Line Hello World
