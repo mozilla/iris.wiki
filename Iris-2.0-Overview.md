@@ -10,7 +10,7 @@ A port to Python 3 allows us to finally be a modern project, and take advantage 
 
 We will rewrite the project to modularize Firefox as a component, setting the stage for extensibility that will allow Iris to be used to automate any desktop application. We will document this feature with an SDK and make the process as simple as possible.
 
-We will replace custom code with standard libraries whenever possible, including adoption of `pytest`, which will attract contributors with previous experience in that test framework. With the use of `pytest`, we will also convert our test library to a simpler format that scales.
+We will replace custom code with standard libraries whenever possible, including adoption of `pytest` [[link](https://docs.pytest.org)], which will attract contributors with previous experience in that test framework. With the use of `pytest`, we will also convert our test library to a simpler format that scales better.
 
 We hope to port the `mozdownload` and `mozrunner` libraries to Python 3, which will also help other teams who depend on them.
 
