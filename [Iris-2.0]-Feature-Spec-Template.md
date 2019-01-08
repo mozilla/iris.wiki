@@ -36,7 +36,7 @@ List of additions/changes to the project structure - estimated.
 
 What impact, if any, does this feature have on the Control Center? Think about runtime arguments, test case format, and anything that will display in the Control Center web page.
 
-- **Localization
+- **Localization**
 
 Does this feature impact localization? 
 
