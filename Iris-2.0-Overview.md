@@ -38,5 +38,5 @@ We will research ways to reduce "oranges" or intermittent/false errors, either v
 
 ### Team productivity:
 
-* We will explore further CI solutions by integrating Travis with AWS and/or Docker. We will also research integrating code quality tools such as SonarQube if they can make our work easier and/or more efficient.
+We will explore further CI solutions by integrating Travis with AWS and/or Docker. We will also research integrating code quality tools such as SonarQube if they can make our work easier and/or more efficient.
 
