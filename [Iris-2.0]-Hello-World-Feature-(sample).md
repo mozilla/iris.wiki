@@ -13,7 +13,7 @@ Matt Wobensmith
 Create a command-line flag that prints "Hello World" to the console.
 
 ### Use case(s):
-An Iris user has been coding all day and is feeling tired. They would like a positive message to cheer them up. They add the `-HELLO` flag when invoking Iris, and they are presented with a pleasing message in the console.
+An Iris developer has been coding all day and is feeling tired. They would like a positive message to cheer them up. They add the `-HELLO` flag when invoking Iris, and they are presented with a pleasing message in the console.
 
 **Example:**
 
