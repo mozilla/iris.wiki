@@ -1,6 +1,6 @@
 ### Summary:
 
-Iris 2.0 is a significant leap from our 2018 efforts. It will enable faster test writing, scale for the future, and most importantly, position Iris as an open-source testing platform that goes beyond desktop Firefox.
+Iris 2.0 is a significant leap from our 2018 efforts. It will enable faster test writing, scale for the future, and most importantly, position Iris as an open-source visual testing platform that goes beyond desktop Firefox.
 
 Targeted release in early May, 2019.
 
