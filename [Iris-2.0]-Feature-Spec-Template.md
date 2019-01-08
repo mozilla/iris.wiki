@@ -36,6 +36,10 @@ List of additions/changes to the project structure - estimated.
 
 What impact, if any, does this feature have on the Control Center? Think about runtime arguments, test case format, and anything that will display in the Control Center web page.
 
+- **Localization
+
+Does this feature impact localization? 
+
 - **Documentation**
 
 Will this feature require new docs, or changes to existing ones?
@@ -60,8 +64,8 @@ Is this feature ready to be implemented or are we waiting for others? Are there 
 Do you anticipate any changes that could impact your design? 
 
 ### Estimated schedule:
-- Spec due date (this)
-- Implementation
-- Troubleshooting/testing
-- Review
-- Final check-in date
+- xxxx-xx-xx Spec due date (this)
+- xxxx-xx-xx Implementation
+- xxxx-xx-xx Code review
+- xxxx-xx-xx Testing
+- xxxx-xx-xx Final check-in date
