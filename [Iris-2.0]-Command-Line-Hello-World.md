@@ -3,7 +3,7 @@
 ### Title:
 Command-Line Hello World
 
-### Author(s):
+### Author:
 Matt Wobensmith
 
 ### Tracking issue:
@@ -12,12 +12,15 @@ Matt Wobensmith
 ### Short description:
 Create a command-line flag that prints "Hello World" to the console.
 
-### Use case(s):
+### Use case:
 An Iris developer has been coding all day and is feeling tired. They would like a positive message to cheer them up. They add the `-HELLO` flag when invoking Iris, and they are presented with a pleasing message in the console.
 
 **Example:**
+```
+iris -HELLO
 
-`iris -HELLO`
+Hello world!
+```
 
 ### Implementation:
 
