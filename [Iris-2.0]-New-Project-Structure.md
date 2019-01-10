@@ -112,7 +112,7 @@ No impact on setup.
 We must finalize this before we do any major work. Making changes to this later is painful.
 
 Open question:
-* Where does the current Firefox `helpers` directory go? Now that we are separating Firefox from core code, it should be target-specific. We can put it inside `targets/firefox` but we also need to make sure it's available to tests. We will have to solve this when we implement the Iris test case base class, which then might be followed by a Firefox intermediate test case class that only our module uses. TBD with that work.
+* Where does the current Firefox `helpers` directory go? Now that we are separating Firefox from core code, it should be target-specific. We can move it to `targets/firefox/helpers` but we also need to make sure it's available to tests in our test directory. We will have to solve this when we implement the Iris test case base class, which then might be followed by an intermediate Firefox test case class that only our module uses. TBD with that work.
 
 - **Other factors that could influence functionality or schedule.**
 
