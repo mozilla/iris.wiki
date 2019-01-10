@@ -22,6 +22,7 @@ This feature will enable the following work items:
 * Integrate `pytest`
 * Separate test case API from internal Iris core code
 * Enable extensibility
+* Test case base class
 
 Before we can finalize those, we need to establish a basic project structure.
  
