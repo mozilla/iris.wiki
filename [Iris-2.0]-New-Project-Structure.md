@@ -36,24 +36,22 @@ This is a proposed directory structure for the project.
     config.ini [2]
     /src [3]
         __init__.py
-        /iris [4]
+        __main__.py [4]
+        /base [5]
             __init__.py
-            __main__.py
-            /base [5]
-                __init__.py
-                target.py
-                test.py
-            /configuration [6]
-            /control_center
-            /core
-                __init__.py
-                /api [7]
-                /util [8]
-            /targets [9]
-                /firefox
-                    app.py [10]
-                    /bootstrap [11]
-            /test_rail [12]
+            target.py
+            test.py
+        /configuration [6]
+        /control_center
+        /core
+            __init__.py
+            /api [7]
+            /util [8]
+        /targets [9]
+            /firefox
+                app.py [10]
+                /bootstrap [11]
+        /test_rail [12]
     /tests
         /firefox
             pytest.ini [13]
@@ -68,7 +66,7 @@ This is a proposed directory structure for the project.
 * [1] Bootstrap scripts that pertain to the whole project go here.
 * [2] Any config files go here, outside of core Iris source code.
 * [3] The `src` directory is intended to separate Iris core - logic and namespace - from tests, as advised [here](https://docs.pytest.org/en/latest/goodpractices.html#tests-outside-application-code).
-* [4] The `iris` directory is used to establish a namespace that looks nice for imports (e.g. `import iris.core.api.*`). It is optional - we don't have to do this. 
+* [4] The `__main__.py` contains Iris core logic.
 * [5] This directory contains base classes for test cases and targets. These base classes only contain data that pertains to Iris as a whole and do not have target-specific data.
 * [6] Can we move the `configuration` folder here?
 * [7] The `api` directory contains the API that is exposed to test cases. No internal Iris APIs go in here.
