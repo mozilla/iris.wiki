@@ -40,3 +40,29 @@ We will research ways to reduce "oranges" or intermittent/false errors, either v
 
 We will explore further CI solutions by integrating Travis with AWS and/or Docker. We will also research integrating code quality tools such as SonarQube if they can make our work easier and/or more efficient.
 
+### Feature breakdown and ownership
+
+* Improved project design and architecture
+  * Port to Python 3 (Silviu, Andrei, Hutu, Matt)
+  * Port mozdownload/mozbase to Python 3 (Hutu) 
+  * New directory structure (Matt)
+  * Extensibility (Matt, Silviu, Andrei)
+  * Integrate pytest (Silviu, Matt)
+* New test case format
+  * Test case base class (Andrei)
+  * Port test library (TBD)
+* Keyboard and Mouse observers (Andrei, Roxana) 
+* OCR improvements (Hutu, Silviu) 
+* Smart region handling (Ioana, Silviu)
+* Improved RTL text handling
+* Dynamic pattern loading (Roxana, Matt)
+* Dynamic string loading (Roxana, Matt)
+* Control Center
+  * UI redesign (Paul, Kristin, Matt) 
+  * Control Center data (Matt, Silviu)
+* CI improvements (AWS/Docker/SonarQube) (Roxana,Andrei)
+* Batch run script (Hutu)
+* Better reports (HTML, Google doc, pastebin) (Andrei, Ioana, Ionut, Silviu)
+* Bugzilla integration (Ionut, Silviu)
+* Better orange handling (TBD)
+
