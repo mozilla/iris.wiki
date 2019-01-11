@@ -35,7 +35,6 @@ This is a proposed directory structure for the project.
     /bootstrap [1]
     config.ini [2]
     /src [3]
-        __init__.py
         __main__.py [4]
         /base [5]
             __init__.py
