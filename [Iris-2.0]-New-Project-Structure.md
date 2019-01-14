@@ -34,6 +34,7 @@ This is a proposed directory structure for the project.
 /iris2 [0]
     /bootstrap [1]
     config.ini [2]
+    setup.py
     /src [3]
         __main__.py [4]
         /base [5]
@@ -58,7 +59,6 @@ This is a proposed directory structure for the project.
                 /b
                     some_test.py [14]
     /tools
-    setup.py
 ```
 
 * [0] The root directory `iris2` will eventually change its name back to `iris` when the project is complete.
