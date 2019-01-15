@@ -24,8 +24,6 @@ We will enhance core logic around keyboard and mouse handling to enhance test st
 
 We would like to load assets directly from the Firefox codebase, to allow dynamic testing that matches the latest build of Firefox. We will load and convert graphical assets, which should minimize work when these assets change. We also would like to load strings, to assist in localization and to avoid the process of manual pattern creation for each locale.
 
-While we support all Tier 1 locales, we may need additional work to support certain RTL text configs with regards to UI layout. We will investigate the problem space and assess the work needed to make RTL builds as easy to test as LTR builds.
-
 
 ### Deployment:
 
@@ -56,7 +54,6 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
 * Keyboard and Mouse observers (Andrei, Roxana) 
 * OCR improvements (Hutu, Silviu) 
 * Smart region handling (Ioana, Silviu)
-* Improved RTL text handling
 * Dynamic pattern loading (Roxana, Matt)
 * Dynamic string loading (Roxana, Matt)
 * Control Center
