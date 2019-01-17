@@ -21,10 +21,10 @@ There will be several discrete JSON files required to display various parts of t
  
 - **Sample code**
 
-`runs.json`
+`runs.json`<p>
 TBD
 
-`run.json`
+`run.json`<p>
 TBD
 
 `targets.json`
@@ -43,7 +43,7 @@ TBD
           [
             {
              "description": "TEST_DESCRIPTION", [7]
-             "enabled": true, [8]
+             "enabled": true/false, [8]
              "file": "/PATH/TO/TEST.py", [9]    
              "locale": "LIST_OF_LOCALES", [10]
              "name": "TEST_NAME", [11]
@@ -58,7 +58,7 @@ TBD
         {
           "type": "checkbox", [15]
           "label": "LABEL", [16]
-          "value": true [17]
+          "value": true/false [17]
         },
         {
           "type": "list", [18]
@@ -86,7 +86,7 @@ TBD
   * [7] A test object will always have a `description`, which is displayed below the test name in the accordion/list.
   * [8] A test object will always have a boolean property `enabled`, which will affect the visual state of the test name in the accordion/list.
   * [9] A test object will always have a property named `file`, equal to the path to the test.
-  * [10] A test object will always have a property named `locale`, with a comma-separated list of locale abbreviations (e.g.)
+  * [10] A test object will always have a property named `locale`, with a comma-separated list of locale abbreviations (e.g. `"en-US, zh-CN, es-ES, de, fr, ru, ar, ko, pt-PT, vi, pl, tr, ro, ja"`)
   * [11] A test object will always have a property named `name`, which is displayed in the accordion/list.
   * [12] A test object will always have a property named `platform`, which is array of names that is used to build a visual representation in the right pane.
   * [13] A test object will always have a property named `tags`, which is a string of comma-delimited values.
@@ -101,14 +101,20 @@ TBD
   * [22] This `label` property is used to specify what label to display next to the text field.
   * [23] This HTML element uses the `value` property to specify what - if any - default text should populate this text field.
 
+**Notes:**
+
+* A package may contain any number of children, and they can be packages or tests. The example here only has one level of packages.
+
+* These are the properties that all tests will have. However, a test may have additional properties and they should be listed along side the base properties mentioned here. All properties should be alphabetized before display.
+
+* The `settings` should be rendered in the page in the order that they are specified in this array. This is to allow the target module developer to have some influence over the look of the settings panel.
 
 
+<p>
 
 
 
 - **New and/or changed files and directories**
-
-- **Control Center**
 
 - **Localization**
 
