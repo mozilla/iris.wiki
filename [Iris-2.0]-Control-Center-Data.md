@@ -107,6 +107,11 @@ TBD
 
 * These are the properties that all tests will have. However, a test may have additional properties and they should be listed along side the base properties mentioned here. All properties should be alphabetized before display.
 
+  * Universal test properties: `description, enabled (bool), file, locale, name, platform [], tags`
+    * Proposed changes from current tests:
+      * Rename `meta` to `description`
+      * Rename `module` to `file`
+
 * The `settings` should be rendered in the page in the order that they are specified in this array. This is to allow the target module developer to have some influence over the look of the settings panel.
 
 
