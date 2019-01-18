@@ -12,7 +12,8 @@ Porting Mozdownload and Mozbase to support Python 3.
 
 ### Use case(s):
 [Mozdownload](https://github.com/mozilla/mozdownload) and [Mozbase](https://dxr.mozilla.org/mozilla-central/source/testing/mozbase/) are used by Iris for testing. Libraries used to simplify the use and testing of Firefox Browser.
-And a lot of people from the community are asking for this [support](https://bugzilla.mozilla.org/show_bug.cgi?id=1093212).
+A lot of people from the community are asking for this [support](https://bugzilla.mozilla.org/show_bug.cgi?id=1093212).
+
 The following Moz packages are all in the top 500 most downloaded PyPI packages of all time:
 * mozdevice
 * mozfile
