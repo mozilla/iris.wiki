@@ -4,7 +4,7 @@
 Kristin Taylor, Paul Silaghi
 
 ### Tracking issue:
-[11](https://github.com/mozilla/iris2/issues/11)
+[#11](https://github.com/mozilla/iris2/issues/11)
 
 ### Short description:
 Experience, interface and interaction design of the control center.
