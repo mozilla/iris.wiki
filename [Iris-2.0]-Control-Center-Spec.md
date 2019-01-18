@@ -1,8 +1,4 @@
-# Iris 2.0 Control Center 
-
-` [Iris 2.0] Hello World`
-
-### Iris 2.0 Control Center Spec
+# Iris 2.0 Control Center Spec
 
 ### Author(s):
 Kristin Taylor
