@@ -11,8 +11,7 @@ https://github.com/mozilla/iris2/issues/2
 Porting Mozdownload and Mozbase to support Python 3.
 
 ### Use case(s):
-[Mozdownload](https://github.com/mozilla/mozdownload) and [Mozbase](https://dxr.mozilla.org/mozilla-central/source/testing/mozbase/) are used by Iris for testing. Libraries used to simplify the use and testing of Firefox Browser.
-A lot of people from the community are asking for this [support](https://bugzilla.mozilla.org/show_bug.cgi?id=1093212).
+[Mozdownload](https://github.com/mozilla/mozdownload) and [Mozbase](https://dxr.mozilla.org/mozilla-central/source/testing/mozbase/) are used by Iris to download Firefox, and to interact with a Firefox instance by controlling its profile and process. A lot of people from the community are asking for this [support](https://bugzilla.mozilla.org/show_bug.cgi?id=1093212).
 
 As the libraries only work with Python 2, these modifications will add Mozbase and Mozdownload support also for Python 3.
 
@@ -53,8 +52,9 @@ TBD
 
 
 ### Risks:
-Python BUG: https://bugs.python.org/issue32745
-ctypes string pointer fields should accept embedded null characters
+* There is an existing Python 3.7 bug that causes these libraries to have problems on that version. However, Iris 2.0 will target Python 3.6, and we expect it will not be a problem for us.
+  * https://bugs.python.org/issue32745 (ctypes string pointer fields should accept embedded null characters)
+
 
 More details to come
 
