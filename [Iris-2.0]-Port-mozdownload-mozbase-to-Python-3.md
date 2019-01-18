@@ -1,5 +1,5 @@
 ### Title: 
-CI improvements
+[Iris 2.0] Support Python 3 in Mozdownload and Mozbase
 
 ### Author(s):
 AndreiH
@@ -8,7 +8,7 @@ AndreiH
 https://github.com/mozilla/iris2/issues/2
 
 ### Short description:
-Porting Mozdownload and Mozbase to Python 3
+Porting Mozdownload and Mozbase to support Python 3
 
 ### Use case(s):
 [Mozdownload](https://github.com/mozilla/mozdownload) and [Mozbase](https://dxr.mozilla.org/mozilla-central/source/testing/mozbase/) are used by Iris to test the Firefox Browser.
