@@ -26,7 +26,7 @@ List of additions/changes to the project structure - estimated.
 - **Control Center**
 
 What impact, if any, does this feature have on the Control Center? Think about runtime arguments, test case format, and anything that will display in the Control Center web page.
-* * Control Center will get a new design
+* * Control Center will get a new design split in 2 pages: 'Create New Run' and 'All Runs'.
   * Control Center will display the data from all target applications Iris will be able to run on: Firefox, Chrome, Safari etc.
   * Control Center will use different JSON formats to load the data
 
