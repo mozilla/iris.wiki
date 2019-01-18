@@ -62,4 +62,99 @@ The information needed from the above example contains fields like `id`, `status
 
 * **Overview**
 
-The implementation starts by creating a new Python Package called `bugzilla` where a `Bugzilla` class will be created.
+The implementation starts by creating a new Python Package called `bugzilla` where a `Bugzilla` class will be created. Inside of it the methods for all API's needed will be created (`login()`, `get_bug_by_id` etc.).
+After that, the next step is to create a method that checks bug status and mark bug as blocked or runnable. The `config.ini` file will be used for login process.
+
+* **Sample Code**
+
+```
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at http://mozilla.org/MPL/2.0/.
+
+import urllib
+from iris.configuration.config_parser import get_config_property
+
+
+class BugzillaAPI(object):
+
+    def __init__(self):
+        self.login()
+
+    def login(self):
+        """
+        Retrieve token after login
+        :return: token_id
+        """
+
+        #Credentials retrieved from config.ini file
+
+        self.user = get_config_property(Bugzilla, 'username')
+        self.password = get_config_property(Bugzilla, 'password')
+
+        result = requests.get('https://bugzilla.mozilla.org/rest/login?login=' + user + '&password=' + password)
+
+        return result
+
+    def get_bug_by_id(self, bug_id, token):
+        """
+        Retrieve bug based on id
+
+        :param bug_id: Id of the searched bug
+        :return: Json object with bug details
+        """
+
+        bug = requests.get('https://bugzilla.mozilla.org/rest/bug/' + bug_id)
+
+        return bug
+
+    def get_bug_status(self):
+
+        """
+        Will parse the result from the get_bug_by_id()
+        :return: Value from the bug status field
+        """
+        return bug_status
+```
+
+- **New and/or changed files and directories**
+
+New Python Package that includes a BugzillaAPI class.
+
+- **Control Center**
+
+N/A
+
+- **Localization**
+
+No. 
+
+- **Documentation**
+
+Will this feature require new docs, or changes to existing ones?
+
+- **Bootstrap** 
+
+Does this feature require changes or additions to the bootstrap scripts? What software and/or system configs are required?
+
+- **Setup**
+
+Does this feature require new Python libraries, or otherwise affect the setup process?
+
+
+### Risks:
+
+- **Dependencies on other people/teams/software.**
+
+Waiting for the necessary support from Iris 2. Also the possibility to change the implementation and/or adding new libraries i think can represent a small risk.
+
+- **Other factors that could influence functionality or schedule.**
+
+Do you anticipate any changes that could impact your design? 
+
+### Estimated schedule:
+- xxxx-xx-xx Spec due date (this)
+- xxxx-xx-xx Implementation
+- xxxx-xx-xx Code review
+- xxxx-xx-xx Testing
+- xxxx-xx-xx Final check-in date
