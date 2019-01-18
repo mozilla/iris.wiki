@@ -54,7 +54,7 @@ TBD
 ### Risks:
 * There is an existing Python 3.7 bug that causes these libraries to have problems on that version. However, Iris 2.0 will target Python 3.6, and we expect it will not be a problem for us.
   * https://bugs.python.org/issue32745 (ctypes string pointer fields should accept embedded null characters)
-
+* These libraries are maintained by other groups, and as such, we depend on their availability. We will work with their schedule to review, approve, and land this code.
 
 More details to come
 
