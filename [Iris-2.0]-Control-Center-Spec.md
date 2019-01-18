@@ -1,10 +1,10 @@
 # Iris 2.0 Control Center Spec
 
 ### Author(s):
-Kristin Taylor
+Kristin Taylor, Paul Silaghi
 
 ### Tracking issue:
-Link to the associated Github issue(s).
+[11](https://github.com/mozilla/iris2/issues/11)
 
 ### Short description:
 Experience, interface and interaction design of the control center.
@@ -26,6 +26,9 @@ List of additions/changes to the project structure - estimated.
 - **Control Center**
 
 What impact, if any, does this feature have on the Control Center? Think about runtime arguments, test case format, and anything that will display in the Control Center web page.
+* * Control Center will get a new design
+  * Control Center will display the data from all target applications Iris will be able to run on: Firefox, Chrome, Safari etc.
+  * Control Center will use different JSON formats to load the data
 
 - **Localization**
 
