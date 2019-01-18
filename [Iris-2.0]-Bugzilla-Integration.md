@@ -1,4 +1,4 @@
-# Create support for identify and retrieve information about the Bugzilla bugs
+# Create the ability to retrieve information about Bugzilla bugs
 
 
 ## Title:
@@ -7,7 +7,7 @@ Bugzilla Integration
 
 ## Authors:
 
-Ionut Budeanu, Silviu Checherita(mentoring)
+Ionut Budeanu, Silviu Checherita (mentoring)
 
 ## Tracking issue:
 
