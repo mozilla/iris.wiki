@@ -14,8 +14,9 @@ The get_matrix(m,n) method acts on the current region and returns a "matrix" obj
 
 **Example:**
 ```
-If a Region named r is 100 x 100 pixels at coordinates (0, 0), the call to r.get_matrix(2,2) will return a 
-matrix of 2 by 2 elements, with each element sized to 50 x 50 pixels.
+If a Region named r is 100 x 100 pixels at coordinates (0, 0), the call to 
+r.get_matrix(2,2) will return a matrix of 2 by 2 elements, with each element 
+sized to 50 x 50 pixels.
 
 [ [ Region(0,0,50,50), Region(50,0,50,50) ],
   [ Region(50,0,50,50), Region(50,50,50,50) ] ]
@@ -55,6 +56,57 @@ even_smaller = my_region.LEFT_HALF
 is_found = exists(another_pattern, even_smaller)
 ```
 
+### Implementation:
+
+- **Overview**
+
+More details about how you will create this feature. 
+ 
+- **Sample code**
+
+TBD
+
+- **New and/or changed files and directories**
+
+
+
+- **Control Center**
+
+This feature is not available in the Control Center, so no impact.
+
+- **Localization**
+
+
+
+- **Documentation**
+
+
+
+- **Bootstrap** 
+
+No changes are required to the bootstrap scripts.
+
+- **Setup**
+
+No changes are required to the setup scripts.
+
+
+### Risks:
+
+- **Dependencies on other people/teams/software.**
+
+No known dependencies.
+
+- **Other factors that could influence functionality or schedule.**
+
+
+
+### Estimated schedule:
+- xxxx-xx-xx Spec due date (this)
+- xxxx-xx-xx Implementation
+- xxxx-xx-xx Code review
+- xxxx-xx-xx Testing
+- xxxx-xx-xx Final check-in date
 
 
 
