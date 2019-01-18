@@ -17,27 +17,15 @@ Travis build can start at a certain hour each day. Also a specific set of tests 
 
 - **Overview**
 
-A Travis .yml config is used to configure the job.
+A Travis .yml config is used to configure the job. This file will contain the branches or the set of branches on which the job will run. Also this is the place where the connection between AWS instances and the project code is also made.
  
 - **Sample code**
 
 TBD
 
-- **New and/or changed files and directories**
-
-TBD
-
-- **Control Center**
-
-TBD
-
-- **Documentation**
-
-TBD
-
 - **Setup**
 
-TBD
+Travis has an install feature. This can be used to install all of the system dependencies.
 
 ### Risks:
 
