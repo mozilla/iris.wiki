@@ -34,7 +34,7 @@ A Travis .yml config is used to configure the job. This file will contain the br
 
 - **Setup**
 
-Travis has an install feature. This can be used to install all of the system dependencies.
+Travis has an 'install' feature. This can be used to install all of the system dependencies.
 
 ### Risks:
 
