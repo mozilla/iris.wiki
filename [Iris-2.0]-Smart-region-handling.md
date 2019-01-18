@@ -19,7 +19,7 @@ r.get_matrix(2,2) will return a matrix of 2 by 2 elements, with each element
 sized to 50 x 50 pixels.
 
 [ [ Region(0,0,50,50), Region(50,0,50,50) ],
-  [ Region(50,0,50,50), Region(50,50,50,50) ] ]
+  [ Region(0,50,50,50), Region(50,50,50,50) ] ]
 
 ```
 
@@ -35,16 +35,16 @@ Region.LEFT_HALF = get_matrix(2,1)[0][0]
 Region.RIGHT_HALF = get_matrix(2,1)[1][0]
 
 Region.TOP_THIRD = get_matrix(1,3)[0][0]
-Region.MIDDLE_THIRD_VERTICAL = get_matrix(1,3)[0][1]
+Region.MIDDLE_THIRD_HORIZONTAL = get_matrix(1,3)[0][1]
 Region.BOTTOM_THIRD = get_matrix(1,3)[0][2]
 
 Region.LEFT_THIRD = get_matrix(3,1)[0][0]
-Region.MIDDLE_THIRD_HORIZONTAL = get_matrix(3,1)[1][0]
+Region.MIDDLE_THIRD_VERTICAL = get_matrix(3,1)[1][0]
 Region.RIGHT_THIRD = get_matrix(3,1)[2][0]
 
 Region.UPPER_LEFT_CORNER = get_matrix(2,2)[0][0]
-Region.UPPER_RIGHT_CORNER = get_matrix(2,2)[0][1]
-Region.BOTTOM_LEFT_CORNER = get_matrix(2,2)[1][0]
+Region.UPPER_RIGHT_CORNER = get_matrix(2,2)[1][0]
+Region.BOTTOM_LEFT_CORNER = get_matrix(2,2)[0][1]
 Region.BOTTOM_RIGHT_CORNER = get_matrix(2,2)[1][1]
 ```
 **Usage:**
