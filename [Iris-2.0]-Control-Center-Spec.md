@@ -1,0 +1,66 @@
+# Iris 2.0 Control Center 
+
+` [Iris 2.0] Hello World`
+
+### Iris 2.0 Control Center Spec
+
+### Author(s):
+Kristin Taylor
+
+### Tracking issue:
+Link to the associated Github issue(s).
+
+### Short description:
+Experience, interface and interaction design of the control center.
+
+### Use case(s):
+Because the control center is the users tool to access Iris’ testing capabilities, its successful design and development is essential for product growth and success.
+
+### Overview:
+
+![Iris Control Center](https://i.imgur.com/TwULjXp.png)
+
+- **Overview**
+
+
+- **New and/or changed files and directories**
+
+List of additions/changes to the project structure - estimated.
+
+- **Control Center**
+
+What impact, if any, does this feature have on the Control Center? Think about runtime arguments, test case format, and anything that will display in the Control Center web page.
+
+- **Localization**
+
+Does this feature impact localization? 
+
+- **Documentation**
+
+Will this feature require new docs, or changes to existing ones?
+
+- **Bootstrap** 
+
+Does this feature require changes or additions to the bootstrap scripts? What software and/or system configs are required?
+
+- **Setup**
+
+Does this feature require new Python libraries, or otherwise affect the setup process?
+
+
+### Risks:
+
+- **Dependencies on other people/teams/software.**
+
+[2019-01-17] Part A of the Control Center is complete and being built. Work on Part B has begun and will rely on approval of team members.
+
+- **Other factors that could influence functionality or schedule.**
+
+Do you anticipate any changes that could impact your design? 
+
+### Estimated schedule:
+- xxxx-xx-xx Spec due date (this)
+- xxxx-xx-xx Implementation
+- xxxx-xx-xx Code review
+- xxxx-xx-xx Testing
+- xxxx-xx-xx Final check-in date
