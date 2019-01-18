@@ -21,7 +21,16 @@ A Travis .yml config is used to configure the job. This file will contain the br
  
 - **Sample code**
 
-TBD
+`deploy:
+      - provider: s3
+        ⋮ # rest of S3 deployment for MyApp.zip
+      - provider: codedeploy
+        access_key_id: "YOUR AWS ACCESS KEY"
+        secret_access_key: "YOUR AWS SECRET KEY"
+        bucket: "S3 Bucket"
+        key: latest/MyApp.zip
+        application: MyApp
+        deployment_group: MyDeploymentGroup`
 
 - **Setup**
 
