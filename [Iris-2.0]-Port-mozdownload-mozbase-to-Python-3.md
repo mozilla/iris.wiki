@@ -53,8 +53,10 @@ TBD
 
 
 ### Risks:
+Python BUG: https://bugs.python.org/issue32745
+ctypes string pointer fields should accept embedded null characters
 
-TBD
+More details to come
 
 ### Estimated schedule:
 - xxxx-xx-xx Spec due date (this)
