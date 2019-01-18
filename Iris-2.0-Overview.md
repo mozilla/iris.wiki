@@ -57,7 +57,7 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
 * Dynamic pattern loading (Roxana, Matt)
 * Dynamic string loading (Roxana, Matt)
 * Control Center
-  * UI redesign (Paul, Kristin, Matt) 
+  * [UI redesign](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Control-Center-Spec) (Paul, Kristin, Matt) 
   * [Control Center data](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Control-Center-Data) (Matt, Silviu)
 * [CI improvements (AWS/Docker/SonarQube)](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-CI-improvements) (Roxana,Andrei)
 * Batch run script (Hutu)
