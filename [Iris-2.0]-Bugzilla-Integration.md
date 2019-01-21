@@ -15,7 +15,7 @@ Ionut Budeanu, Silviu Checherita (mentoring)
 
 ## Short description:
 
-The integration system with Bugzilla will have to include 3 basic features: Bugzilla Login, Bug identification and Identified bug status. These feature methods aims to provide data for Iris in order to know what is the resolution for a bug just to know if it can be run or not.
+The integration system with Bugzilla will have to include 3 basic features: Bugzilla Login, Bug identification and Identified bug status. This will provide a simple API to determine Bugzilla bug status, which can be used to determine whether a test should be run.
 
 ## Use case:
 
@@ -26,6 +26,8 @@ The Bugzilla REST API called BzApi offers support for login process by using sim
 Second step and third step are represented by identifying the bug that blocks the Iris tests.
 
 In order to verify the resolution of the bug Iris needs to identify it inside the Bugzilla. For that two methods called `get_bug_by_id()` and `get_bug_status()` will be developed and inside of them the Bugzilla REST API will be used to retrieve the details of the bug/bugs.
+
+Or current system to determine if a test should run it's a really time consumer. This feature will make the bug status identification process a lot easier because everything will be verified automatically in manner of seconds and in the future we'll no longer need to verify the bug status manually.
 
 ### Example:
 
@@ -64,6 +66,22 @@ The information needed from the above example contains fields like `id`, `status
 
 The implementation starts by creating a new Python Package called `bugzilla` where a `Bugzilla` class will be created. Inside of it the methods for all API's needed will be created (`login()`, `get_bug_by_id` etc.).
 After that, the next step is to create a method that checks bug status and mark bug as blocked or runnable. The `config.ini` file will be used for login process.
+
+* **New section for config.ini file**
+
+```
+
+#Bugzilla integration section
+#for connecting to Bugzilla in order to determine a bug status
+
+[Bugzilla]
+username=username
+password=password_token
+bugzilla_url='https://bugzilla.mozilla.org/rest/login?'
+
+```
+
+A bug status can be determined without a login but there are some circumstances where some bugs requires from user to be logged in. Also this functionality can help us in the future.
 
 * **Sample Code**
 
