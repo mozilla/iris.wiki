@@ -15,6 +15,7 @@ At the moment we only integrated, with Travis, 2 tests which run using a Linux i
 
 Keyboard manipulation will be fixed with a better handle of the keyboard character ctype codes(windows) for each operating system.
 We should also be able to run on multiple operating systems (Travis supports multiple OSs since Oct. 2018)
+
 `os:
   - windows
   - linux
