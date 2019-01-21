@@ -51,7 +51,7 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
 * New test case format
   * Test case base class (Andrei)
   * Port test library (TBD)
-* [Keyboard and Mouse observers] (https://github.com/mozilla/iris2/wiki/Keyboard-and-Mouse-observers) (Andrei, Roxana) 
+* [Keyboard and Mouse observers](https://github.com/mozilla/iris2/wiki/Keyboard-and-Mouse-observers) (Andrei, Roxana) 
 * OCR improvements (Hutu, Silviu) 
 * [Smart region handling](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Smart-region-handling) (Ioana, Silviu)
 * Dynamic pattern loading (Roxana, Matt)
