@@ -19,7 +19,9 @@ We should also be able to run on multiple operating systems (Travis supports mul
   - windows
   - linux
   - osx` 
+
 or 
+
 `os:
   - windows`
 
