@@ -8,9 +8,10 @@ Roxana Robotin, Andrei Filip
 [13](https://github.com/mozilla/iris2/issues/13)
 
 ### Short description:
-Continuous integration is needed to run and report full test suites, so we can get up to date tests data on latest changes made on the tested project. Travis and AWS machines are used to start test builds integrated in our GitHub project.
+Continuous integration is made using Travis and AWS machines to start test builds integrated in our GitHub project.
 
 ### Use case(s):
+
 Travis build can start at a certain hour each day. Also a specific set of tests can be run on each commit in git on different branches. It is also possible to run tests on only one OS 
 
 ### Implementation:
@@ -38,7 +39,7 @@ Travis has an 'install' feature. This can be used to install all of the system d
 
 ### Risks:
 
-TBD
+An AWS EC2 instance is needed to run the tests. Also we need an AWS account with at least start and stop instance permissions.
 
 ### Estimated schedule:
 - xxxx-xx-xx Spec due date (this)
