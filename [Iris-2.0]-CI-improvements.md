@@ -53,7 +53,7 @@ Travis has an 'install' feature. This can be used to install all of the system d
 
 ### Risks:
 
-An AWS EC2 instance is needed to run the tests. Also we need an AWS account(access_key_id and secret_access_key). Also some properties like the region and the bucket the instance belongs to.
+An AWS EC2 instance is needed to run the tests. Also we need an AWS account(access_key_id and secret_access_key). Also some properties like the region and the bucket the instance belongs to. We will also need minimum hardware specifications (TBD)
 
 ### Estimated schedule:
 - xxxx-xx-xx Spec due date (this)
