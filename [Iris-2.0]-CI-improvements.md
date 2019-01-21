@@ -11,6 +11,9 @@ Roxana Robotin, Andrei Filip
 Continuous integration is made using Travis and AWS machines to start test builds integrated in our GitHub project.
 
 ### Use case(s):
+At the moment we only integrated, with Travis, 2 tests which run using a Linux image each time a commit is made in GitHub. This is because we don't have Keyboard manipulation support on Travis yet (our tests use many keyboard shortcuts)
+
+This will be fixed with a better handle of the keyboard character ctype codes
 
 Travis build can start at a certain hour each day. Also a specific set of tests can be run on each commit in git on different branches. It is also possible to run tests on only one OS 
 
