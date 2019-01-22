@@ -11,22 +11,10 @@ Roxana Robotin, Andrei Filip
 Continuous integration is made using Travis and AWS machines to start test builds integrated in our GitHub project.
 
 ### Use case(s):
-At the moment we only integrated, with Travis, 2 tests which run using a Linux image each time a commit is made in GitHub. This is because we don't have Keyboard manipulation support on Travis yet (our tests use many keyboard shortcuts)
+At the moment we only integrated, with Travis, 2 tests which run using a virtual Linux image each time a commit is made in GitHub (iris). This does not support the keys manipulation.
 
-Keyboard manipulation will be fixed with a better handle of the keyboard character ctype codes(windows) for each operating system.
-We should also be able to run on multiple operating systems (Travis supports multiple OSs since Oct. 2018)
-
-`os:
-  - windows
-  - linux
-  - osx` 
-
-or 
-
-`os:
-  - windows`
-
-Travis builds can start at a certain hour each day. 
+Keyboard manipulation is fixed in iris2 by using the Xlib library.
+Travis builds can start at a certain hour each day on a AWS virtual machine. 
 
 ### Implementation:
 
@@ -53,7 +41,7 @@ Travis has an 'install' feature. This can be used to install all of the system d
 
 ### Risks:
 
-An AWS EC2 instance is needed to run the tests. Also we need an AWS account(access_key_id and secret_access_key). Also some properties like the region and the bucket the instance belongs to. We will also need minimum hardware specifications (TBD)
+An AWS EC2 instance is needed to run the tests. We need an AWS account(access_key_id and secret_access_key). Also some properties like the region and the bucket the instance belongs to. We will also need minimum hardware specifications (TBD)
 
 ### Estimated schedule:
 - xxxx-xx-xx Spec due date (this)
