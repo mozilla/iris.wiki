@@ -13,7 +13,7 @@ Continuous integration is made using Travis and AWS machines to start test build
 ### Use case(s):
 At the moment we only integrated, with Travis, 2 tests which run using a virtual Linux image each time a commit is made in GitHub (iris). This does not support the keys manipulation.
 
-Keyboard manipulation is fixed in iris2 by using the Xlib library.
+Keyboard manipulation is fixed in iris2 by using the Xlib library only in the virtual environments. PyAutoGui is going to be used for the physical machines only, when the tests will run on a non-virtual environment.  We will implement a solution for the tests to use either one of the libraries (Xlib or pyautogui) based on the environment they are running.
 Travis builds can start at a certain hour each day on a AWS virtual machine. 
 
 ### Implementation:
