@@ -15,21 +15,6 @@ Porting Mozdownload and Mozbase to support Python 3.
 
 As the libraries only work with Python 2, these modifications will add Mozbase and Mozdownload support also for Python 3.
 
-The following Moz packages are all in the top 500 most downloaded PyPI packages of all time:
-* mozdevice
-* mozfile
-* mozhttpd
-* mozinfo
-* mozlog
-* moznetwork
-* mozprocess
-* mozprofile
-* mozrunner
-* mozsystemmonitor
-* moztest
-* mozversion
-
-
 ### Implementation:
 
 - **Overview**
@@ -52,6 +37,7 @@ TBD
 
 
 ### Risks:
+* These Mozilla Packages may depend on one another. As we work on previous listed packages we may need to update other packages as well as they use methods from one another. (Details of Packages that Iris and packages dependencies will be added asap)
 * There is an existing Python 3.7 bug that causes these libraries to have problems on that version. However, Iris 2.0 will target Python 3.6, and we expect it will not be a problem for us.
   * https://bugs.python.org/issue32745 (ctypes string pointer fields should accept embedded null characters)
 * These libraries are maintained by other groups, and as such, we depend on their availability. We will work with their schedule to review, approve, and land this code.
