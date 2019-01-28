@@ -29,22 +29,22 @@ User can use some reserved getter properties to take advantage of this feature a
 **Example:**
 ```
 Region.TOP_HALF = get_matrix(1,2)[0][0]
-Region.BOTTOM_HALF = get_matrix(1,2)[0][1]
+Region.BOTTOM_HALF = get_matrix(1,2)[1][0]
 
 Region.LEFT_HALF = get_matrix(2,1)[0][0]
-Region.RIGHT_HALF = get_matrix(2,1)[1][0]
+Region.RIGHT_HALF = get_matrix(2,1)[0][1]
 
 Region.TOP_THIRD = get_matrix(1,3)[0][0]
-Region.MIDDLE_THIRD_HORIZONTAL = get_matrix(1,3)[0][1]
-Region.BOTTOM_THIRD = get_matrix(1,3)[0][2]
+Region.MIDDLE_THIRD_HORIZONTAL = get_matrix(1,3)[1][0]
+Region.BOTTOM_THIRD = get_matrix(1,3)[2][0]
 
 Region.LEFT_THIRD = get_matrix(3,1)[0][0]
-Region.MIDDLE_THIRD_VERTICAL = get_matrix(3,1)[1][0]
-Region.RIGHT_THIRD = get_matrix(3,1)[2][0]
+Region.MIDDLE_THIRD_VERTICAL = get_matrix(3,1)[0][1]
+Region.RIGHT_THIRD = get_matrix(3,1)[0][2]
 
 Region.UPPER_LEFT_CORNER = get_matrix(2,2)[0][0]
-Region.UPPER_RIGHT_CORNER = get_matrix(2,2)[1][0]
-Region.BOTTOM_LEFT_CORNER = get_matrix(2,2)[0][1]
+Region.UPPER_RIGHT_CORNER = get_matrix(2,2)[0][1]
+Region.BOTTOM_LEFT_CORNER = get_matrix(2,2)[1][0]
 Region.BOTTOM_RIGHT_CORNER = get_matrix(2,2)[1][1]
 ```
 **Usage:**
