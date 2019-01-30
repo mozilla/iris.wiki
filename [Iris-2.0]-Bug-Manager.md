@@ -1,4 +1,4 @@
-# Create the ability to retrieve information about Bugzilla bugs
+# Create the ability to retrieve information about Bugzilla bugs and GitHub issues.
 
 
 ## Title:
