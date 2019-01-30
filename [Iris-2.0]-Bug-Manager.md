@@ -23,7 +23,7 @@ This API will be used to determine whether a test should be run. Currently we kn
 
 Our current system to determine if a test should run it's a really time consumer. This feature will make the bug status identification process a lot easier because everything will be verified automatically in manner of seconds and in the future we'll no longer need to verify the bug status manually.
 
-### Bugzilla Example:
+### Bugzilla Response Example:
 
 ```
 "flags": [`
