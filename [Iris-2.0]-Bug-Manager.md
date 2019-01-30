@@ -3,7 +3,7 @@
 
 ## Title:
 
-Bugzilla Integration
+Bug Manager
 
 ## Authors:
 
