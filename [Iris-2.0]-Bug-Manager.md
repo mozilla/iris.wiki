@@ -23,7 +23,7 @@ This API will be used to determine whether a test should be run. Currently we kn
 
 Our current system to determine if a test should run it's a really time consumer. This feature will make the bug status identification process a lot easier because everything will be verified automatically in manner of seconds and in the future we'll no longer need to verify the bug status manually.
 
-### Example:
+### Bugzilla Example:
 
 ```
 "flags": [`
@@ -53,6 +53,8 @@ Our current system to determine if a test should run it's a really time consumer
 ```
 
 The information needed from the above example contains fields like `id`, `status` and `paltform`.
+
+These fields will be retrieved using the `bugzilla` library with which we can log in to the `Bugzilla` using an `API key` provided by the Bugzilla platform. Also with this library we can parse the response JSON and we can retrieve various information like in the above example.
 
 ## Implementation
 
