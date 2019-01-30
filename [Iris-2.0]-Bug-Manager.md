@@ -15,19 +15,13 @@ Ionut Budeanu, Silviu Checherita (mentoring)
 
 ## Short description:
 
-The integration system with Bugzilla will have to include 3 basic features: Bugzilla Login, Bug identification and Identified bug status. This will provide a simple API to determine Bugzilla bug status, which can be used to determine whether a test should be run.
+The integration system with Bugzilla and GitHub will provide a simple API to determine GitHub and Bugzilla bug status, which can be used to determine whether a test should be run.
 
 ## Use case:
 
-First step to be made is represented by the Login process.
+This API will be used to determine whether a test should be run. Currently we know that we have tests that are `blocked by` a Bugzilla bug or a Github issue. At the beginning of each test there will be a hook where we'll check the bug or issue status and depends on the response received from API we'll know if the bug is still reproducible or is fixed in order for test to be run. 
 
-The Bugzilla REST API called BzApi offers support for login process by using simply `username` and `password` as an argument to an HTTP call and if the credentials are correct the user will be logged in.
-
-Second step and third step are represented by identifying the bug that blocks the Iris tests.
-
-In order to verify the resolution of the bug Iris needs to identify it inside the Bugzilla. For that two methods called `get_bug_by_id()` and `get_bug_status()` will be developed and inside of them the Bugzilla REST API will be used to retrieve the details of the bug/bugs.
-
-Or current system to determine if a test should run it's a really time consumer. This feature will make the bug status identification process a lot easier because everything will be verified automatically in manner of seconds and in the future we'll no longer need to verify the bug status manually.
+Our current system to determine if a test should run it's a really time consumer. This feature will make the bug status identification process a lot easier because everything will be verified automatically in manner of seconds and in the future we'll no longer need to verify the bug status manually.
 
 ### Example:
 
