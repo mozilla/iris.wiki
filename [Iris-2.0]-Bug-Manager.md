@@ -56,6 +56,8 @@ The information needed from the above example contains fields like `id`, `status
 
 These fields will be retrieved using the `bugzilla` library with which we can log in to the `Bugzilla` using an `API key` provided by the Bugzilla platform. Also with this library we can parse the response JSON and we can retrieve various information like in the above example.
 
+### GitHub Response Example:
+
 ## Implementation
 
 * **Overview**
