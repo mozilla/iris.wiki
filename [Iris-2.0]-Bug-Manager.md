@@ -86,7 +86,7 @@ Inside of it, the structure is based on 3 main methods: `get_github_issue()`, `g
 
 First two methods will deliver the information received from the both REST API's: bugzilla and github and inside of the third one is created some logic in order to determine if a test should run based on the responses received from the API's. 
 
-Information like `API key` or 'url' will be held inside of the `config.ini` file.
+Information like `API key` or `url` will be held inside of the `config.ini` file.
 
 * **New sections for config.ini file**
 
