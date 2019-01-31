@@ -28,8 +28,6 @@ Our current system to determine if a test should run it's a really time consumer
 ```
 "flags": [`
         `{`
-          `"type_id": 11,`
-          `"modification_date": "2014-09-28T21:03:47Z",`
           `"name": "blocker",`
           `"status": "?",`
           `"id": 2906,`
@@ -39,36 +37,22 @@ Our current system to determine if a test should run it's a really time consumer
       `],`
       `"resolution": "INVALID",`
       `"id": 35,`
-      `"qa_contact": "",`
       `"version": "1.0",`
       `"status": "RESOLVED",`
-      `"creator": "user@bugzilla.org",`
-      `"cf_drop_down": "---",`
-      `"summary": "test bug",`
-      `"last_change_time": "2014-09-23T19:12:17Z",`
       `"platform": "All",`
-      `"url": "",`
       `"classification": "Unclassified",`
       `"cc_detail": [
 ```
 
 The information needed from the above example contains fields like `id`, `status` and `paltform`.
 
-These fields will be retrieved using the `bugzilla` library with which we can log in to the `Bugzilla` using an `API key` provided by the Bugzilla platform. Also with this library we can parse the response JSON and we can retrieve various information like in the above example.
+These fields will be retrieved using the [bugzilla](https://pypi.org/project/bugzilla/) library with which we can log in to the `Bugzilla` using an `API key` provided by the Bugzilla platform. Also with this library we can parse the response JSON and we can retrieve various information like in the above example.
 
 ### GitHub Response Example:
 
 ```
 {
     "id": 1,
-    "node_id": "MDU6SXNzdWUx",
-    "url": "https://api.github.com/repos/octocat/Hello-World/issues/1347",
-    "repository_url": "https://api.github.com/repos/octocat/Hello-World",
-    "labels_url": "https://api.github.com/repos/octocat/Hello-World/issues/1347/labels{/name}",
-    "comments_url": "https://api.github.com/repos/octocat/Hello-World/issues/1347/comments",
-    "events_url": "https://api.github.com/repos/octocat/Hello-World/issues/1347/events",
-    "html_url": "https://github.com/octocat/Hello-World/issues/1347",
-    "number": 1347,
     "state": "open",
     "title": "Found a bug",
     "body": "I'm having a problem with this.",
@@ -78,40 +62,42 @@ These fields will be retrieved using the `bugzilla` library with which we can lo
       "node_id": "MDQ6VXNlcjE=",
       "avatar_url": "https://github.com/images/error/octocat_happy.gif",
       "gravatar_id": "",
-      "url": "https://api.github.com/users/octocat",
-      "html_url": "https://github.com/octocat",
-      "followers_url": "https://api.github.com/users/octocat/followers",
-      "following_url": "https://api.github.com/users/octocat/following{/other_user}",
-      "gists_url": "https://api.github.com/users/octocat/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/octocat/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/octocat/subscriptions",
-      "organizations_url": "https://api.github.com/users/octocat/orgs",
-      "repos_url": "https://api.github.com/users/octocat/repos",
-      "events_url": "https://api.github.com/users/octocat/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/octocat/received_events",
-      "type": "User",
-      "site_admin": false
+      "url": "https://api.github.com/users/octocat"
     }
 ```
 
+The library used for identifying the `id` and the needed info from this response including fields like `state` and `title`, it's called [PyGithub](https://pygithub.readthedocs.io/en/latest/introduction.html). With this library we can access the needed repo and also we can parse the `JSON` response in order to extract various information.
+
+The API token can be created [here](https://github.com/settings/tokens).
+
+For determine on which platform the issue is reproducible we'll check if the issue title contains `[platform]` .
+
+### Title Example:
+
+`[Win]Github API test issue`
+ 
 ## Implementation
 
 * **Overview**
 
-The implementation starts by creating a new Python Package called `bugzilla` where a `Bugzilla` class will be created. Inside of it the methods for all API's needed will be created (`login()`, `get_bug_by_id` etc.).
-After that, the next step is to create a method that checks bug status and mark bug as blocked or runnable. The `config.ini` file will be used for login process.
+The implementation starts by creating a new Python module named `bug_management` which will be under the `api` package. The absolute path is represented like this: `your_iris_directory/iris2/src/core/api/bug_management.py`.
 
-* **New section for config.ini file**
+Inside of it, the structure is based on 3 main methods: `get_github_issue()`, `get_bugzilla_bug()` and `is_blocked()`.
+
+First two methods will deliver the information received from the both REST API's: bugzilla and github and inside of the third one is created some logic in order to determine if a test should run based on the responses received from the API's. 
+
+Information like `API key` or 'url' will be held inside of the `config.ini` file.
+
+* **New sections for config.ini file**
 
 ```
 
-#Bugzilla integration section
-#for connecting to Bugzilla in order to determine a bug status
+[GitHub]
+github_key=github_token
 
 [Bugzilla]
-username=username
-password=password_token
-bugzilla_url='https://bugzilla.mozilla.org/rest/login?'
+api_key=bugzilla_api_key
+bugzilla_url=https://bugzilla.mozilla.org/rest/
 
 ```
 
@@ -124,49 +110,51 @@ A bug status can be determined without a login but there are some circumstances 
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import urllib
-from iris.configuration.config_parser import get_config_property
+from github import Github
+import bugzilla
+from src.configuration.config_parser import get_config_property
+from src.core.api.os_helpers import OSHelper
+
+api_key = get_config_property('Bugzilla', 'api_key')
+base_url = get_config_property('Bugzilla', 'bugzilla_url')
+g = Github(get_config_property('GitHub', 'github_key'))
+
+bugzilla_os = {'win': 'Windows 10', 'win7': 'Windows 7', 'linux': 'Linux', 'mac': 'macOS'}
 
 
-class BugzillaAPI(object):
+def get_github_issue(id):
+    repo = [x for x in g.get_user().get_repos() if x.name == 'iris2']
+    if len(repo) > 0:
+        return repo[0].get_issue(id)
+    else:
+        return None
 
-    def __init__(self):
-        self.login()
 
-    def login(self):
-        """
-        Retrieve token after login
-        :return: token_id
-        """
+def get_bugzilla_bug(id):
+    b = bugzilla.Bugzilla(url=base_url, api_key=api_key)
+    return b.get_bug(id)
 
-        #Credentials retrieved from config.ini file
 
-        self.user = get_config_property(Bugzilla, 'username')
-        self.password = get_config_property(Bugzilla, 'password')
-
-        result = requests.get('https://bugzilla.mozilla.org/rest/login?login=' + user + '&password=' + password)
-
-        return result
-
-    def get_bug_by_id(self, bug_id, token):
-        """
-        Retrieve bug based on id
-
-        :param bug_id: Id of the searched bug
-        :return: Json object with bug details
-        """
-
-        bug = requests.get('https://bugzilla.mozilla.org/rest/bug/' + bug_id)
-
-        return bug
-
-    def get_bug_status(self):
-
-        """
-        Will parse the result from the get_bug_by_id()
-        :return: Value from the bug status field
-        """
-        return bug_status
+def is_blocked(id):
+    if 'issue_' in id:
+        bug = get_github_issue(id).state
+        if bug.state == 'closed':
+            return False
+        else:
+            if OSHelper.get_os() in bug.title:
+                return True
+            else:
+                return False
+    else:
+        bug = get_bugzilla_bug(id)
+        print(bug.status, bug.platform)
+        if bug.status in ['CLOSED', 'RESOLVED']:
+            return False
+        else:
+            if bugzilla_os[OSHelper.get_os()] == bug.platform or bug.platform in ['All', 'Unspecified']:
+                return True
+            else:
+                return False
 ```
 
 - **New and/or changed files and directories**
