@@ -41,7 +41,16 @@ Travis has an 'install' feature. This can be used to install all of the system d
 
 ### Risks:
 
-An AWS EC2 instance is needed to run the tests. We need an AWS account(access_key_id and secret_access_key). Also some properties like the region and the bucket the instance belongs to. We will also need minimum hardware specifications (TBD)
+Since we are going to deploy in an AWS environment, we will need:
+    * An Ubuntu 16.04 AWS EC2 instance with a role containing a S3 read and get policy. 
+    * A bucket to store the iris application data
+    * We need an AWS account(access_key_id and secret_access_key) with AmazonS3FullAccess and AWSCodeDeployFullAccess permissions. Also with permissions to start/stop/access the instance and to access the bucket.
+    * Some properties like the region and the bucket the instance belongs to. 
+    * We will also need a t.medium instance with a moderate network, in order to run tests flawlessly.
+    * An application and a deployment_group. If this needs too much effort on creating the application, and the group, I think it will be mush easier to have an account with enough permissions to create the application/group.
+
+We need this since we are accessing the instance and the bucket through the travis config file, and also by using a ssh connection.
+
 
 ### Estimated schedule:
 - xxxx-xx-xx Spec due date (this)
