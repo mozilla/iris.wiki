@@ -59,7 +59,8 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
 * Control Center
   * [UI redesign](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Control-Center-Spec) (Paul, Kristin, Matt) 
   * [Control Center data](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Control-Center-Data) (Matt, Silviu)
-* [CI improvements (AWS/Docker/SonarQube)](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-CI-improvements) (Roxana,Andrei)
+* [CI improvements (AWS/Docker)](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-CI-improvements) (Roxana,Andrei)
+* [SonarQube](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-SonarQube)(Roxana, Andrei)
 * Batch run script (Hutu)
 * Better reports (HTML, Google doc, pastebin) (Andrei, Ioana, Ionut, Silviu)
 * [Bugzilla integration](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Bugzilla-Integration) (Ionut, Silviu)
