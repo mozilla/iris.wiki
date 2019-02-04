@@ -75,12 +75,34 @@ For determine on which platform the issue is reproducible we'll check if the iss
 ### Title Example:
 
 `[Win]Github API test issue`
- 
+
+### Errors Handling
+
+Both libraries `bugzilla` and `PyGithub` handle errors by throwing an `Exception`. Each method will contain a try-except block where we'll treat those exceptions. In case of a connection failure inside of the `is_blocked` method we'll treat a custom `BugManagerException` that will return always `True` (if the connection fails the issue will be treated as blocked).
+
+### Example:
+
+```
+def get_bugzilla_bug(id):
+    try:
+       ...
+    except Exception:
+        raise BugManagerError('Bugzilla API call failed') 
+```
+
+```
+def is_blocked(id):
+    try:
+       ...
+    except BugManagerError:
+        return True
+```
+
 ## Implementation
 
 * **Overview**
 
-The implementation starts by creating a new Python module named `bug_management` which will be under the `api` package. The absolute path is represented like this: `your_iris_directory/iris2/src/core/api/bug_management.py`.
+The implementation starts by creating a new Python module named `bug_management` which will be under the `api` package. The absolute path is represented like this: `your_iris_directory/iris2/targets/firefox/bug_manager.py`.
 
 Inside of it, the structure is based on 3 main methods: `get_github_issue()`, `get_bugzilla_bug()` and `is_blocked()`.
 
@@ -100,6 +122,8 @@ api_key=bugzilla_api_key
 bugzilla_url=https://bugzilla.mozilla.org/rest/
 
 ```
+
+
 
 A bug status can be determined without a login but there are some circumstances where some bugs requires from user to be logged in. Also this functionality can help us in the future.
 
@@ -170,7 +194,7 @@ def is_blocked(id):
 
 - **New and/or changed files and directories**
 
-New Python Package that includes a BugzillaAPI class.
+New Python Module inside of the Firefox package (`iris2/targets/firefox/bug_manager.py`).
 
 - **Control Center**
 
@@ -182,15 +206,19 @@ No.
 
 - **Documentation**
 
-Will this feature require new docs, or changes to existing ones?
+No.
 
 - **Bootstrap** 
 
-Does this feature require changes or additions to the bootstrap scripts? What software and/or system configs are required?
+No.
 
 - **Setup**
 
 Does this feature require new Python libraries, or otherwise affect the setup process?
+This implementation will require 2 new Python libraries:
+
+- [bugzilla](https://pypi.org/project/bugzilla/)
+- [PyGithub](https://pygithub.readthedocs.io/en/latest/introduction.html)
 
 
 ### Risks:
@@ -201,7 +229,7 @@ Waiting for the necessary support from Iris 2. Also the possibility to change th
 
 - **Other factors that could influence functionality or schedule.**
 
-Do you anticipate any changes that could impact your design? 
+The only thing that can affect our current design is the library changes and updates. 
 
 ### Estimated schedule:
 - xxxx-xx-xx Spec due date (this)
