@@ -78,7 +78,7 @@ For determine on which platform the issue is reproducible we'll check if the iss
 
 ### Errors Handling
 
-Both libraries `bugzilla` and `PyGithub` handle errors by throwing an `Exception`. Each method will contain a try-except block where we'll treat those exceptions. In case of a connection failure inside of the `is_blocked` method we'll treat a custom `BugManagerException` that will return always `True` (if the connection fails the issue will be treated as blocked).
+Both libraries `bugzilla` and `PyGithub` handle errors by throwing an `Exception`. Each method will contain a try-except block where we'll gonna treat those exceptions. In case of a connection failure inside of the `is_blocked` method we'll treat a custom `BugManagerException` that will return always `True` (if the connection fails the issue will be treated as blocked).
 
 ### Example:
 
