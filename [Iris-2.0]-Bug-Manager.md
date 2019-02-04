@@ -214,7 +214,6 @@ No.
 
 - **Setup**
 
-Does this feature require new Python libraries, or otherwise affect the setup process?
 This implementation will require 2 new Python libraries:
 
 - [bugzilla](https://pypi.org/project/bugzilla/)
