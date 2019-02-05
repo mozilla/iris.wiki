@@ -54,6 +54,7 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
 * [Keyboard and Mouse observers](https://github.com/mozilla/iris2/wiki/Keyboard-and-Mouse-observers) (Andrei, Roxana) 
 * OCR improvements (Hutu, Silviu) 
 * [Smart region handling](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Smart-region-handling) (Ioana, Silviu)
+* [Download Firefox API](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Download-Firefox-API) (Silviu, Matt)
 * Dynamic pattern loading (Roxana, Matt)
 * Dynamic string loading (Roxana, Matt)
 * Control Center
