@@ -110,7 +110,29 @@ There will be several discrete JSON files required to display various parts of t
 <hr>
 
 `runs.json`<p>
-TBD
+
+```
+{
+ "runs": [
+  {
+   "duration": 96, [1]
+   "failed": 1, [2]
+   "id": "20181121164616", [3]
+   "locale": "en-US", [4]
+   "target": "firefox", [5]
+   "total": 2 [6]
+  }
+ ]
+}
+```
+
+ * [1] The duration of the run, in seconds
+ * [2] Number of failed tests
+ * [3] Unique ID of run, derived from a timestamp (YYYYMMDDHHMMSS)
+ * [4] Locale of target
+ * [5] Target name, to be used to find image icon on disk in reserved location
+ * [6] Total tests run
+
 <hr>
 
 `run.json`<p>
