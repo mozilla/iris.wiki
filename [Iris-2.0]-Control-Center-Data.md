@@ -52,17 +52,19 @@ There will be several discrete JSON files required to display various parts of t
         {
           "type": "checkbox", [15]
           "label": "LABEL", [16]
-          "value": true/false [17]
+          "value": true/false, [17]
+          "default": true/false [17a]
         },
         {
           "type": "list", [18]
           "label": "LABEL", [19]
-          "value": [] [20]
+          "value": [], [20]
+          "default": value [21a]
         },
         {
           "type": "text", [21]
           "label": "LABEL", [22]
-          "value": "TEXT" [23]
+          "value": "TEXT", [23]
         }        
       ]
     }
@@ -86,9 +88,11 @@ There will be several discrete JSON files required to display various parts of t
   * [15] An HTML element object uses the property `type` to indicate which control to display, here as a checkbox.
   * [16] An HTML element object uses the property `label` to indicate the desired string to display next to this checkbox.
   * [17] This HTML element object uses the boolean property `value` to indicate default checked state of this checkbox.
+    * [17a] The `default` value will be used to indicate the default display state of this checkbox.
   * [18] An HTML element object with property `type` equal to `list` specifies a drop-down list.
   * [19] This `label` property is used to specify what label to display next to the drop-down list.
   * [20] This HTML element object uses the `value` property to specify an array of values to display in the list.
+    * [20a] The `default` value will be used to indicate the default selected value in this list.
   * [21] An HTML element object with property `type` equal to `text` specifies an editable text field.
   * [22] This `label` property is used to specify what label to display next to the text field.
   * [23] This HTML element uses the `value` property to specify what - if any - default text should populate this text field.
