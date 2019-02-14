@@ -53,7 +53,6 @@ There will be several discrete JSON files required to display various parts of t
           "type": "checkbox", [15]
           "label": "LABEL", [16]
           "value": true/false, [17]
-          "default": true/false [17a]
         },
         {
           "type": "list", [18]
