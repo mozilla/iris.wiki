@@ -87,7 +87,6 @@ There will be several discrete JSON files required to display various parts of t
   * [15] An HTML element object uses the property `type` to indicate which control to display, here as a checkbox.
   * [16] An HTML element object uses the property `label` to indicate the desired string to display next to this checkbox.
   * [17] This HTML element object uses the boolean property `value` to indicate default checked state of this checkbox.
-    * [17a] The `default` value will be used to indicate the default display state of this checkbox.
   * [18] An HTML element object with property `type` equal to `list` specifies a drop-down list.
   * [19] This `label` property is used to specify what label to display next to the drop-down list.
   * [20] This HTML element object uses the `value` property to specify an array of values to display in the list.
