@@ -50,20 +50,22 @@ There will be several discrete JSON files required to display various parts of t
       "settings": [14]
       [
         {
-          "type": "checkbox", [15]
-          "label": "LABEL", [16]
-          "value": true/false, [17]
+          "name": "" [15]
+          "type": "checkbox", [16]
+          "label": "LABEL", [17]
+          "value": true/false, [18]
         },
         {
-          "type": "list", [18]
-          "label": "LABEL", [19]
-          "value": [], [20]
-          "default": value [21a]
+          "name": "",
+          "type": "list", [19]
+          "label": "LABEL", [20]
+          "value": [], [21]
+          "default": value [22]
         },
         {
-          "type": "text", [21]
-          "label": "LABEL", [22]
-          "value": "TEXT", [23]
+          "type": "text", [23]
+          "label": "LABEL", [24]
+          "value": "TEXT", [25]
         }        
       ]
     }
@@ -84,16 +86,17 @@ There will be several discrete JSON files required to display various parts of t
   * [12] A test object will always have a property named `platform`, which is array of names that is used to build a visual representation in the right pane.
   * [13] A test object will always have a property named `tags`, which is a string of comma-delimited values.
   * [14] A target object will always have a property named `settings`, which is an array of zero or more ordered HTML controls to be displayed in the right pane.
-  * [15] An HTML element object uses the property `type` to indicate which control to display, here as a checkbox.
-  * [16] An HTML element object uses the property `label` to indicate the desired string to display next to this checkbox.
-  * [17] This HTML element object uses the boolean property `value` to indicate default checked state of this checkbox.
-  * [18] An HTML element object with property `type` equal to `list` specifies a drop-down list.
-  * [19] This `label` property is used to specify what label to display next to the drop-down list.
-  * [20] This HTML element object uses the `value` property to specify an array of values to display in the list.
-    * [20a] The `default` value will be used to indicate the default selected value in this list.
-  * [21] An HTML element object with property `type` equal to `text` specifies an editable text field.
-  * [22] This `label` property is used to specify what label to display next to the text field.
-  * [23] This HTML element uses the `value` property to specify what - if any - default text should populate this text field.
+  * [15] An HTML element object uses the property `name` to indicate the variable name to be associated with the returned value of this control.
+  * [16] An HTML element object uses the property `type` to indicate which control to display, here as a checkbox.
+  * [17] An HTML element object uses the property `label` to indicate the desired string to display next to this checkbox.
+  * [18] This HTML element object uses the boolean property `value` to indicate default checked state of this checkbox.
+  * [19] An HTML element object with property `type` equal to `list` specifies a drop-down list.
+  * [20] This `label` property is used to specify what label to display next to the drop-down list.
+  * [21] This HTML element object uses the `value` property to specify an array of values to display in the list.
+  * [22] The `default` value will be used to indicate the default selected value in this list.
+  * [23] An HTML element object with property `type` equal to `text` specifies an editable text field.
+  * [24] This `label` property is used to specify what label to display next to the text field.
+  * [25] This HTML element uses the `value` property to specify what - if any - default text should populate this text field.
 
 
 **Notes:**
