@@ -192,7 +192,7 @@ There will be several discrete JSON files required to display various parts of t
           }, 
           "debug_image_directory": "/Users/username/.iris2/runs/RUN_ID/package_name/test_name/debug_images", [10]
           "debug_images": [], [11]
-          "meta": "This is an empty test case that does nothing", 
+          "description": "This is an empty test case that does nothing", 
           "name": "TEST_NAME", 
           "result": "FAILED", 
           "time": 8,
@@ -220,7 +220,7 @@ There will be several discrete JSON files required to display various parts of t
           }, 
           "debug_image_directory": "/Users/username/.iris2/runs/RUN_ID/package_name/test_name/debug_images", 
           "debug_images": [], 
-          "meta": "This is an empty test case that does nothing", 
+          "description": "This is an empty test case that does nothing", 
           "name": "TEST_NAME", 
           "result": "FAILED", 
           "time": 8,
