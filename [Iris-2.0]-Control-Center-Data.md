@@ -43,6 +43,7 @@ There will be several discrete JSON files required to display various parts of t
              "name": "TEST_NAME", [11]
              "platform": ["linux", "osx", "win"], [12]
              "tags": "TAG_NAMES", [13]
+             "values": [] [13a]
             }
           ]
         }
@@ -85,6 +86,7 @@ There will be several discrete JSON files required to display various parts of t
   * [11] A test object will always have a property named `name`, which is displayed in the accordion/list.
   * [12] A test object will always have a property named `platform`, which is array of names that is used to build a visual representation in the right pane.
   * [13] A test object will always have a property named `tags`, which is a string of comma-delimited values.
+  * [13a] A test object may have a property named `values`, which is an array of target-specific key/value pairs.
   * [14] A target object will always have a property named `settings`, which is an array of zero or more ordered HTML controls to be displayed in the right pane.
   * [15] An HTML element object uses the property `name` to indicate the variable name to be associated with the returned value of this control.
   * [16] An HTML element object uses the property `type` to indicate which control to display, here as a checkbox.
@@ -103,12 +105,14 @@ There will be several discrete JSON files required to display various parts of t
 
 * A package may contain any number of children, and they can be packages or tests. The example here only has one level of packages.
 
-* These are the properties that all tests will have. However, a test may have additional properties and they should be listed along side the base properties mentioned here. All properties should be alphabetized before display.
+* Universal test properties: `description, enabled (bool), file, locale, name, platform [], tags`
+  * Proposed changes from current tests:
+    * Rename `meta` to `description`
+    * Rename `module` to `file`
 
-  * Universal test properties: `description, enabled (bool), file, locale, name, platform [], tags`
-    * Proposed changes from current tests:
-      * Rename `meta` to `description`
-      * Rename `module` to `file`
+* These are the properties that all tests will have. However, a test may have additional properties in the `values` array, and they should be listed along side the base properties mentioned here. All properties should be alphabetized before display.
+
+
 
 * The `settings` should be rendered in the page in the order that they are specified in this array. This is to allow the target module developer to have some influence over the look of the settings panel.
 
@@ -178,15 +182,14 @@ There will be several discrete JSON files required to display various parts of t
       "name": "PACKAGE_NAME", [6]
       "children": [ [7]
         {
-          "asserts": [ [8]
-            {
+          "assert": { [8]
               "actual": false, 
-              "error": "LONG_MULTILINE_ERROR_MESSAGE_GOES_HERE", [9]
+              "call_stack": "LONG_MULTILINE_ERROR_MESSAGE_GOES_HERE", [9],
+              "code": "LONG_MULTILINE_CODE_SNIPPET_GOES_HERE", [9a]
               "expected": true, 
-              "message": "test", 
+              "message": "A sentence that describes the condition being tested", 
               "outcome": "FAILED"
-            }
-          ], 
+          }, 
           "debug_image_directory": "/Users/username/.iris2/runs/RUN_ID/package_name/test_name/debug_images", [10]
           "debug_images": [], [11]
           "meta": "This is an empty test case that does nothing", 
@@ -207,15 +210,14 @@ There will be several discrete JSON files required to display various parts of t
       "name": "PACKAGE_NAME",
       "children": [
         {
-          "asserts": [
-            {
+          "assert": { [14]
               "actual": false, 
-              "error": "LONG_MULTILINE_ERROR_MESSAGE_GOES_HERE", 
+              "call_stack": "LONG_MULTILINE_ERROR_MESSAGE_GOES_HERE",
+              "code": "LONG_MULTILINE_CODE_SNIPPET_GOES_HERE",
               "expected": true, 
-              "message": "test", 
+              "message": "A sentence that describes the condition being tested", 
               "outcome": "FAILED"
-            }
-          ], 
+          }, 
           "debug_image_directory": "/Users/username/.iris2/runs/RUN_ID/package_name/test_name/debug_images", 
           "debug_images": [], 
           "meta": "This is an empty test case that does nothing", 
@@ -240,12 +242,14 @@ There will be several discrete JSON files required to display various parts of t
  * [5] This is the data that will be placed under "Failed Tests"
  * [6] This is a package name, equal to a directory name.
  * [7] The presence of a `children` array indicates that this is a package containing zero or more sub items.
- * [8] The list of items in the `asserts` array will be displayed in an area specific for asserts. 
- * [9] The `error` value will be a long string that will require wrappable text and a `fixed-width font`.
+ * [8] The `assert` object will be displayed in an area specific for asserts. 
+ * [9] The `call_stack` value will be a long string that will require wrappable text and a `fixed-width font`.
+ * [9a] The `code` value will be a long string that will require wrappable text and a `fixed-width font`.
  * [10] The `debug_image_directory` is not to be displayed, but instead, used to build links to the next item below in [11].
  * [11] The `debug_images` array is a list of file names to be concatenated to the value in [10] in order to be displayed in the image carousel.
  * [12] This serves the same purpose as item [4] above, except that it applies to test cases. 
  * [13] This is the data that will be placed under "All Tests". It is in the same format as "Failed Tests" but may contain far more items.
+ * [14] If a test has failed, it will contain an assert object. A passed test will not.
 
 <hr>
 
