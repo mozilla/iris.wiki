@@ -43,7 +43,7 @@ There will be several discrete JSON files required to display various parts of t
              "name": "TEST_NAME", [11]
              "platform": ["linux", "osx", "win"], [12]
              "tags": "TAG_NAMES", [13]
-             "values": [] [13a]
+             "values": {} [13a]
             }
           ]
         }
@@ -86,7 +86,7 @@ There will be several discrete JSON files required to display various parts of t
   * [11] A test object will always have a property named `name`, which is displayed in the accordion/list.
   * [12] A test object will always have a property named `platform`, which is array of names that is used to build a visual representation in the right pane.
   * [13] A test object will always have a property named `tags`, which is a string of comma-delimited values.
-  * [13a] A test object may have a property named `values`, which is an array of target-specific key/value pairs.
+  * [13a] A test object may have a property named `values`, which is an object containing target-specific key/value pairs.
   * [14] A target object will always have a property named `settings`, which is an array of zero or more ordered HTML controls to be displayed in the right pane.
   * [15] An HTML element object uses the property `name` to indicate the variable name to be associated with the returned value of this control.
   * [16] An HTML element object uses the property `type` to indicate which control to display, here as a checkbox.
