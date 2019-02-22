@@ -22,6 +22,8 @@ Once the developer has finished their Iris target, an end user will get the Iris
 - **Overview**
 
 The `targets` folder contains all test targets supported in Iris. Firefox is one of them,  by default. Whenever Iris is invoked, it scans the `targets` folder for viable test targets and queries their assets, in an attempt to a) verify them and b) collect their metadata in order to present it in the Control Center, to allow the user to interact with it.
+
+TBD: tests, arg subparsers
  
 - **Sample code**
 
@@ -43,27 +45,27 @@ Each target must have the following items:
 
 - **New and/or changed files and directories**
 
-List of additions/changes to the project structure - estimated.
+TBD
 
 - **Control Center**
 
-What impact, if any, does this feature have on the Control Center? Think about runtime arguments, test case format, and anything that will display in the Control Center web page.
+This feature has a specific API to be used to affect data in the Control Center, such as target icon/name, tests, as well as any desired controls to be used to configure a test run.
 
 - **Localization**
 
-Does this feature impact localization? 
+This should not impact localization.
 
 - **Documentation**
 
-Will this feature require new docs, or changes to existing ones?
+This will require an SDK document.
 
 - **Bootstrap** 
 
-Does this feature require changes or additions to the bootstrap scripts? What software and/or system configs are required?
+If a bootstrap folder is present within the target folder, the main bootstrap script will prompt the user to run it. A target's bootstrap script is responsible for detecting platform/OS details when determining what to install.
 
 - **Setup**
 
-Does this feature require new Python libraries, or otherwise affect the setup process?
+TBD
 
 
 ### Risks:
