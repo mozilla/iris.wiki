@@ -46,7 +46,7 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
   * Port to Python 3 (Silviu, Andrei, Hutu, Matt)
   * [Port mozdownload/mozbase to Python 3](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Port-mozdownload-mozbase-to-Python-3) (Hutu) 
   * [New project structure](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-New-Project-Structure) (Matt)
-  * Extensibility (Matt, Silviu, Andrei)
+  * [Extensibility](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Extensibility) (Matt, Silviu, Andrei)
   * Integrate `pytest` (Silviu, Matt)
 * New test case format
   * Test case base class (Andrei)
