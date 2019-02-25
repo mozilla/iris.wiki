@@ -48,7 +48,7 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
   * [New project structure](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-New-Project-Structure) (Matt)
   * [Extensibility](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Extensibility) (Matt, Silviu, Andrei)
   * Integrate `pytest` (Silviu, Matt)
-* New test case format
+* [New test case format](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-New-test-case-format) (Matt)
   * Test case base class (Andrei)
   * Port test library (TBD)
 * [Keyboard and Mouse observers](https://github.com/mozilla/iris2/wiki/Keyboard-and-Mouse-observers) (Andrei, Roxana) 
