@@ -19,10 +19,9 @@ Because the control center is the users tool to access Iris’ testing capabilit
 
 Iris 2.0 Control Center will give our users the ability to test multiple applications. In the mockup bellow they are shown as Firefox, Slack, Chrome, Safari and Web App. 
 
-
-
-
 ![Create a New Run - Iris 2.0 Control Center](https://i.imgur.com/gPxqIvv.png)
+
+
 
 ![View Failed Assert - Iris 2.0 Control Center](https://i.imgur.com/wI2MJho.png)
 
@@ -60,13 +59,19 @@ Does this feature require new Python libraries, or otherwise affect the setup pr
 - **Dependencies on other people/teams/software.**
 
 [2019-01-17] Part A of the Control Center is complete and being built. Work on Part B has begun and will rely on approval of team members.
+[2019-02-28] The control center utilize [a 3rd party library](https://benhowell.github.io/react-grid-gallery/ ) for debug thumbnails and image carousel. 
+[2019-0-2-28] The control center will utilize [a 3rd party library](https://github.com/github/time-elements) to calculate the completed time on the runs table. 
+
 
 - **Other factors that could influence functionality or schedule.**
 
 Do you anticipate any changes that could impact your design? 
 
+- **Future features**
+Giving users the ability to search tests cases when creating a would allow for easier discoverability and add to Iris' usefulness. Search was originally built into the UI, but we had to set it aside for the time because we did not anticipate having the time and technical capabilities to successfully engineer it.
+
 ### Estimated schedule:
-- xxxx-xx-xx Spec due date (this)
+- 2019-03-01 Spec due date (this)
 - xxxx-xx-xx Implementation
 - xxxx-xx-xx Code review
 - xxxx-xx-xx Testing
