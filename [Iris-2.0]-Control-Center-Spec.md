@@ -24,6 +24,8 @@ Iris 2.0 Control Center will give our users the ability to test multiple applica
 
 ![Create a New Run - Iris 2.0 Control Center](https://i.imgur.com/gPxqIvv.png)
 
+![View Failed Assert - Iris 2.0 Control Center](https://i.imgur.com/wI2MJho.png)
+
 
 - **New and/or changed files and directories**
 
