@@ -22,7 +22,7 @@ Iris 2.0 Control Center will give our users the ability to test multiple applica
 
 
 
-![Create a New Run - Iris 2.0 Control Center ](https://imgur.com/gPxqIvv)
+![Create a New Run - Iris 2.0 Control Center](https://i.imgur.com/gPxqIvv.png)
 
 
 - **New and/or changed files and directories**
