@@ -19,7 +19,10 @@ Because the control center is the users tool to access Iris’ testing capabilit
 
 Iris 2.0 Control Center will give our users the ability to test multiple applications. In the mockup bellow they are shown as Firefox, Slack, Chrome, Safari and Web App. 
 
-![Iris Control Center](https://i.imgur.com/hLTZs7g.png)
+
+
+
+![Create a New Run - Iris 2.0 Control Center ](https://imgur.com/gPxqIvv)
 
 
 - **New and/or changed files and directories**
