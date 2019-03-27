@@ -39,10 +39,7 @@ There will be several discrete JSON files required to display various parts of t
              "description": "TEST_DESCRIPTION", [7]
              "enabled": true/false, [8]
              "file": "/PATH/TO/TEST.py", [9]    
-             "locale": "LIST_OF_LOCALES", [10]
              "name": "TEST_NAME", [11]
-             "platform": ["linux", "osx", "win"], [12]
-             "tags": "TAG_NAMES", [13]
              "values": {} [13a]
             }
           ]
@@ -82,10 +79,10 @@ There will be several discrete JSON files required to display various parts of t
   * [7] A test object will always have a `description`, which is displayed below the test name in the accordion/list.
   * [8] A test object will always have a boolean property `enabled`, which will affect the visual state of the test name in the accordion/list.
   * [9] A test object will always have a property named `file`, equal to the path to the test.
-  * [10] A test object will always have a property named `locale`, with a comma-separated list of locale abbreviations (e.g. `"en-US, zh-CN, es-ES, de, fr, ru, ar, ko, pt-PT, vi, pl, tr, ro, ja"`)
+  * [10] (deleted: locale)
   * [11] A test object will always have a property named `name`, which is displayed in the accordion/list.
-  * [12] A test object will always have a property named `platform`, which is array of names that is used to build a visual representation in the right pane.
-  * [13] A test object will always have a property named `tags`, which is a string of comma-delimited values.
+  * [12] (deleted: platform)
+  * [13] (deleted: tags)
   * [13a] A test object may have a property named `values`, which is an object containing target-specific key/value pairs.
   * [14] A target object will always have a property named `settings`, which is an array of zero or more ordered HTML controls to be displayed in the right pane.
   * [15] An HTML element object uses the property `name` to indicate the variable name to be associated with the returned value of this control.
@@ -105,7 +102,7 @@ There will be several discrete JSON files required to display various parts of t
 
 * A package may contain any number of children, and they can be packages or tests. The example here only has one level of packages.
 
-* Universal test properties: `description, enabled (bool), file, locale, name, platform [], tags`
+* Universal test properties: `description, enabled (bool), file, name`
   * Proposed changes from current tests:
     * Rename `meta` to `description`
     * Rename `module` to `file`
@@ -127,7 +124,6 @@ There will be several discrete JSON files required to display various parts of t
    "duration": 96, [1]
    "failed": 1, [2]
    "id": "20181121164616", [3]
-   "locale": "en-US", [4]
    "target": "firefox", [5]
    "total": 2 [6]
   }
@@ -138,7 +134,7 @@ There will be several discrete JSON files required to display various parts of t
  * [1] The duration of the run, in seconds
  * [2] Number of failed tests
  * [3] Unique ID of run, derived from a timestamp (YYYYMMDDHHMMSS)
- * [4] Locale of target
+ * [4] (deleted: locale)
  * [5] Target name, to be used to find image icon on disk in reserved location
  * [6] Total tests run
 
@@ -174,7 +170,8 @@ There will be several discrete JSON files required to display various parts of t
   "values": { [4]
     "channel": "beta",
     "fx_build_id": "20181119162153", 
-    "fx_version": "64.0"
+    "fx_version": "64.0", 
+    "locale": "en-US"
     }
   }, 
   "failed_tests": [ [5]
