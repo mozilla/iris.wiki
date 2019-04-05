@@ -2,7 +2,7 @@
 
 Iris 2.0 is a significant leap from our 2018 efforts. It will enable faster test writing, scale for the future, and most importantly, position Iris as an open-source visual testing platform that goes beyond desktop Firefox.
 
-Targeted release in early May, 2019.
+Targeted release in early June, 2019.
 
 ([Jump to feature breakdown and owners](https://github.com/mozilla/iris2/wiki/Iris-2.0-Overview#feature-breakdown-and-ownership))
 
@@ -21,8 +21,6 @@ We hope to port the `mozdownload` and `mozbase` libraries to Python 3, which wil
 We will finally make OCR a first-class citizen in Iris 2.0 by taking advantage of Tesseract 4. This is also improved by smarter region handling, which will assist in pattern search as well.
 
 We will enhance core logic around keyboard and mouse handling to enhance test stability as well as to enable us to run in virtualized environments. 
-
-We would like to load assets directly from the Firefox codebase, to allow dynamic testing that matches the latest build of Firefox. We will load and convert graphical assets, which should minimize work when these assets change. We also would like to load strings, to assist in localization and to avoid the process of manual pattern creation for each locale.
 
 
 ### Deployment:
@@ -55,15 +53,17 @@ We will explore further CI solutions by integrating Travis with AWS/Docker. We w
 * OCR improvements (Hutu, Silviu) 
 * [Smart region handling](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Smart-region-handling) (Ioana, Silviu)
 * [Download Firefox API](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Download-Firefox-API) (Silviu, Matt)
-* Dynamic pattern loading (Roxana, Matt)
-* Dynamic string loading (Roxana, Matt)
 * Control Center
   * [UI redesign](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Control-Center-Spec) (Paul, Kristin, Matt) 
   * [Control Center data](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Control-Center-Data) (Matt, Silviu)
 * [CI improvements (AWS/Docker)](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-CI-improvements) (Roxana,Andrei)
-* [SonarQube](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-SonarQube)(Roxana, Andrei)
 * Batch run script (Hutu)
 * Better reports (HTML, Google doc, pastebin) (Andrei, Ioana, Ionut, Silviu)
 * [Bugzilla integration](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-Bugzilla-Integration) (Ionut, Silviu)
+
+Deferred:
+* Dynamic pattern loading (Roxana, Matt)
+* Dynamic string loading (Roxana, Matt)
 * Better orange handling (TBD)
+* [SonarQube](https://github.com/mozilla/iris2/wiki/%5BIris-2.0%5D-SonarQube)(Roxana, Andrei)
 
