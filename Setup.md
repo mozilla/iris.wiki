@@ -28,7 +28,7 @@ cd iris2
 cd ~/iris2
 pipenv install
 pipenv shell
-iris
+iris -k
 ````
 <hr>
 
@@ -78,7 +78,7 @@ Note: This will take around 10 minutes to download, compile, and install depende
 ```
 pipenv install
 pipenv shell
-iris
+iris -k
 ```
 <hr>
 
