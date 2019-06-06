@@ -30,6 +30,9 @@ pipenv install
 pipenv shell
 iris -k
 ````
+
+NOTE: If your test just starts the Firefox instance and then nothing happens, please have a look in Security Preferences > Security & Privacy > Privacy > Accessibility - you might have to allow your terminal application in the list.
+
 <hr>
 
 
