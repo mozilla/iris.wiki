@@ -6,7 +6,7 @@
      - All others are untested, and while they may work, they are not currently supported.
 * All instructions assume that Git is already installed.
 * Recommended minimum supported screen resolution is 1920 x 1080 for Windows and Linux, default for display (2880 x 1800 for retina Mac and 1440 x 900 for non-retina Mac)
-* **Important:** when running Iris, make sure that no Firefox instances are open or visible, including launcher/dock icons not present by default, as these will interfere with Iris itself. Also, keep in mind that when Iris is running, it will be commanding all user input, so don't run it while you are actively working on something else.
+* **Important:** when running Iris, make sure that you have saved any work that you have open. When Iris is running, it commands all user input, and can interfere with any document or interface that matches a given test.
 
 <hr>
 
@@ -18,7 +18,7 @@ git clone https://github.com/mozilla/iris
 ```
 2. Run the Mac bootstrap script.
 ```
-cd iris2
+cd iris
 ./bootstrap/bootstrap.sh
 ```
 3. **Restart** your Mac in order for certain libraries to be recognized.
