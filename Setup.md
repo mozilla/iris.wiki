@@ -1,7 +1,7 @@
 ## System requirements
 
-* Supports [Mac](https://github.com/mozilla/iris2/wiki/Setup#mac-instructions
-), [Windows 7/10 (Professional)](https://github.com/mozilla/iris2/wiki/Setup#windows-7--windows-10-instructions
+* Supports [Mac](https://github.com/mozilla/iris/wiki/Setup#mac-instructions
+), [Windows 7/10 (Professional)](https://github.com/mozilla/iris/wiki/Setup#windows-7--windows-10-instructions
 ) and [Ubuntu Linux 16.04](https://github.com/mozilla/iris2/wiki/Setup#ubuntu-linux-instructions). 
      - All others are untested, and while they may work, they are not currently supported.
 * All instructions assume that Git is already installed.
@@ -11,10 +11,10 @@
 <hr>
 
 ## Mac instructions:
-1. Clone the Iris2 repo.
+1. Clone the Iris repo.
 ```
 cd ~
-git clone https://github.com/mozilla/iris2
+git clone https://github.com/mozilla/iris
 ```
 2. Run the Mac bootstrap script.
 ```
@@ -25,7 +25,7 @@ cd iris2
 4. In System Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
 5. Launch Iris.
 ```
-cd ~/iris2
+cd ~/iris
 pipenv install
 pipenv shell
 iris -k
@@ -45,8 +45,8 @@ Windows 7 requires [Powershell 5](https://www.microsoft.com/en-us/download/detai
 2. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
 
 ```
-git clone https://github.com/mozilla/iris2
-cd iris2
+git clone https://github.com/mozilla/iris
+cd iris
 bootstrap\bootstrap.sh
 ```
 
@@ -71,8 +71,8 @@ iris -k
 2. Launch the terminal and run the following commands.
 ```
 cd ~
-git clone https://github.com/mozilla/iris2
-cd iris2
+git clone https://github.com/mozilla/iris
+cd iris
 ./bootstrap/bootstrap.sh
 ```
 Note: This will take around 10 minutes to download, compile, and install dependencies.
@@ -97,7 +97,7 @@ You can use any IDE that you are comfortable with, but we recommend [PyCharm](ht
 
 <hr>
 
-## Disable System Keyring
+## Disable System Keyring (Linux)
 
 Some tests covering the save credentials functionality may prompt to enter Keyring password. 
 ![keyring linux](https://farm9.staticflickr.com/8787/16716456754_309c39513c_o.png)
@@ -109,6 +109,6 @@ To do this follow:
 1. On the Password and Keys panel, right-click on the "Default keyring," and choose "Change Password."
 ![linux keyring](https://farm8.staticflickr.com/7740/17159959750_ba5b675b00_b.jpg)
 
-2. Leave new password blanc 
+2. Leave new password blank.
 
 From now on, you won't be prompted to unlock the default keyring.
