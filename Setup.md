@@ -66,18 +66,18 @@ iris -k
 <hr>
 
 ## Ubuntu Linux instructions:
-0. Follow instructions below for disabling Keyring.
 1. Open Settings > Displays > "Scale for Menu and Title bars:" and verify that it is set to 1.
-2. Launch the terminal and run the following commands.
+2. Close any active applications and file system windows.
+3. Launch the terminal and run the following commands.
 ```
 cd ~
 git clone https://github.com/mozilla/iris
 cd iris
 ./bootstrap/bootstrap.sh
 ```
-Note: This will take around 10 minutes to download, compile, and install dependencies.
+Note: This will take around 15 minutes to download, compile, and install dependencies.
 
-3. Run the following commands to complete installation and launch Iris.
+4. Run the following commands to complete installation and launch Iris.
 ```
 pipenv install
 pipenv shell
@@ -94,21 +94,3 @@ If you have never used Sikuli, it is highly encouraged to visit their [site](htt
 ## Optional: PyCharm IDE
 
 You can use any IDE that you are comfortable with, but we recommend [PyCharm](https://www.jetbrains.com/pycharm/). 
-
-<hr>
-
-## Disable System Keyring (Linux)
-
-Some tests covering the save credentials functionality may prompt to enter Keyring password. 
-![keyring linux](https://farm9.staticflickr.com/8787/16716456754_309c39513c_o.png)
-
-In order to avoid this dialog in test runs. You must switch Keyring password off manually with your user password. 
-
-To do this follow: 
-
-1. On the Password and Keys panel, right-click on the "Default keyring," and choose "Change Password."
-![linux keyring](https://farm8.staticflickr.com/7740/17159959750_ba5b675b00_b.jpg)
-
-2. Leave new password blank.
-
-From now on, you won't be prompted to unlock the default keyring.
