@@ -1,32 +1,28 @@
-Hi there!
+### Intro
 
-This project is a port of Iris, from Python 2 to 3. For now, the project is spread across both repos until this port is complete. 
+Welcome to Mozilla Iris! This is a free, open-source desktop automation tool that you can use to drive keyboard and mouse activity, and interact with patterns and text on-screen. It is conceptually similar to tools like Eggplant, Silk, and Sikuli (more on that later) so if you've ever used those before, hopefully you'll find this project intuitive. 
 
-If you are interested in contributing, please read the wiki on the [original Iris repo](https://github.com/mozilla/iris/wiki/Contributions) for instructions.
+It is largely written in Python 3, with an emphasis on ease-of-use. We provide a simple API and test case model that aims to appeal to programmers of all experience levels. Iris is a good project for novices who are just learning how to write automation tests.
 
-Original page below:
+### History
 
-<hr>
-# Welcome to Iris!
+Iris began in early 2018 as a tool to automate hundreds of manual test cases for Mozilla Firefox. We needed a solution that was robust, could adapt to UI and user flow changes, and enabled rapid test development. Once we finished our first iteration, we decided to rewrite it as a generic tool that could be used to automate anything on the desktop. 
 
-Iris is a new test suite for Firefox that hopes to solve some common problems related to automated testing. What makes it different from other Firefox test suites is that it uses on-screen bitmap detection as its central logic, with the ability to drive mouse and keyboard to simulate a Firefox user. 
+One of our big inspirations has been the previously-mentioned [Sikuli](http://sikulix.com/). This open source project from MIT provided a simplified API and development tool that focused users on writing basic yet powerful programs while abstracting many technical details. We share the same goal, and went to the effort of implementing the majority of their APIs in Iris. 
 
-Some basic principles of Iris:
+### Details
 
-* **Fast.**
-  * Rapid test case development.
-  * Automates most things in Firefox quickly.
-* **Simple.** 
-  * Minimal amounts of code needed to get started. 
-  * No knowledge of underlying Firefox code required.
-* **Flexible.** 
-  * Handles complex user interactions.
-  * Adapts as Firefox grows. 
+Under the hood, we use different Python libraries for user interaction, as well as image comparison and text recognition. You can access these by writing what we call a "target" and providing a folder of tests. This target - with its tests - is actually a [pytest](https://docs.pytest.org/en/latest/) plugin, so if you have experience in `pytest`, Iris natively supports this. 
 
-This project - built in Python - was inspired by [Sikuli](http://sikulix.com/) and its API. If you've never heard of Sikuli before, it is highly recommended that you view their demos, download their tools, and experiment with it. The concepts learned from Sikuli - and even large parts of their core API - are applicable to Iris.
+Basic technical model of Iris:
+* Iris API
+* `pytest`
+	* Target
+	* Tests
+* Control Center web UI
 
-Like Sikuli, Iris aims to appeal to novice Python programmers, as well as anyone else who wishes to make Firefox better. 
+And the magic glue that ties it together.
 
-If you are interested in helping with Iris, great! See our [contributor page](https://github.com/mozilla/iris/wiki/Contributions) for more information.
+We include a minimal target called "Sample" that does very little except run two tests. However, it is included to demonstrate how simple it is to write a target for Iris.
 
-
+To get started in Iris, it is recommended that you fork the repo into your own GitHub profile and work locally. Documentation is still in progress. We will provide complete API docs, as well as guidelines for creating your own target. Please check back for updates.
