@@ -26,3 +26,7 @@ And the magic glue that ties it together.
 We include a minimal target called "Sample" that does very little except run two tests. However, it is included to demonstrate how simple it is to write a target for Iris.
 
 To get started in Iris, it is recommended that you fork the repo into your own GitHub profile and work locally. Documentation is still in progress. We will provide complete API docs, as well as guidelines for creating your own target. Please check back for updates.
+
+### Iris for Firefox
+
+We have developed an extensive test suite for Mozilla Firefox that you can view [here](https://github.com/mozilla/iris_firefox). It is a superset of this project and contains both target code and tests for Firefox, on top of the code from this repo. Feel free to work with both, but these projects remain separate to keep the core Iris project generalized for all purposes.
