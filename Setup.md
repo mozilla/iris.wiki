@@ -16,7 +16,7 @@
 cd ~
 git clone https://github.com/mozilla/iris
 ```
-2. Run the Mac bootstrap script. Note: this will install some software as well as make some system changes. If you disagree, the script will allow you to exit.
+2. Run the Mac bootstrap script. Please note: this will install some software as well as make some system changes. If you disagree, the script will allow you to exit.
 ```
 cd iris
 ./bootstrap/bootstrap.sh
@@ -46,8 +46,8 @@ NOTE: If your test just starts the Firefox instance and then nothing happens, pl
 Windows 7 requires [Powershell 5](https://www.microsoft.com/en-us/download/details.aspx?id=34595) and the latest [.NET framework version 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653). In addition, please make sure you are using the default theme for the operating system, and not a custom theme such as "Aero," as this is not supported.
 
 1. Launch the terminal.
-2. Run the following commands.<br>
-Note: 
+2. Run the following commands. Please note:
+
 * The script will prompt you to restart the terminal twice. 
 * This will install some software as well as make some system changes. If you disagree, the script will allow you to exit.
 
@@ -75,8 +75,7 @@ iris -k
 ## Ubuntu Linux instructions:
 1. Open Settings > Displays > "Scale for Menu and Title bars:" and verify that it is set to 1.
 2. Close any active applications and file system windows.
-3. Launch the terminal and run the following commands.
-<br>Note: 
+3. Launch the terminal and run the following commands. Please note: 
 * This will install some software as well as make some system changes. If you disagree, the script will allow you to exit.
 * This will take around 15 minutes to download, compile, and install dependencies.
 ```
