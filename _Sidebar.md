@@ -9,7 +9,7 @@
 **Running Iris**
 * [Basic workflow](https://github.com/mozilla/iris/wiki/Basic-Workflow)
   * [Email reports](https://github.com/mozilla/iris/wiki/Generating-email-reports)
-* Useful examples - coming soon
+* [Useful examples](https://github.com/mozilla/iris/wiki/Command-line-examples)
 * Using the Control Center - coming soon
 * Runtime argument list - coming soon
 
