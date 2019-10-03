@@ -38,6 +38,8 @@ python project_check.py
 
 **Some things you can do if you get errors in this script:**<br>
 * Exit the virtualenv by typing `exit` and set up the virtualenv once again.
+* Delete any previous existing virtual env by typing `pipenv --rm`.
+* When creating the virtual env, clear cached files by passing in a flag: `pipenv install --clear`
 * Restart your terminal and/or computer.
 * Update to the latest version of Iris via `git pull` and try the above steps again. 
 * Delete the local clone of Iris and start over.
