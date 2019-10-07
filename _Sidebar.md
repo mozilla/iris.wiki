@@ -14,11 +14,8 @@
 * Runtime argument list - coming soon
 
 **Contributing to Iris**
-* [Contributors](https://github.com/mozilla/iris/wiki/Contributions) 
-* [Creating images](https://github.com/mozilla/iris/wiki/Creating-images)
 * Iris APIs - coming soon
+* [Creating images](https://github.com/mozilla/iris/wiki/Creating-images)
 * [Code style guide](https://github.com/mozilla/iris/wiki/Code-style-guide)
-
-**Iris Team Workflow**
 * [Getting code into Iris](https://github.com/mozilla/iris/wiki/Developer-Workflow)
 * [Communicating with the team](https://github.com/mozilla/iris/wiki/Communicating-with-the-Iris-team)
