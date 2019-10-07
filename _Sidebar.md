@@ -16,6 +16,6 @@
 **Contributing to Iris**
 * Iris APIs - coming soon
 * [Creating images](https://github.com/mozilla/iris/wiki/Creating-images)
-* [Code style guide](https://github.com/mozilla/iris/wiki/Code-style-guide)
+* Code style guide - coming soon
 * [Getting code into Iris](https://github.com/mozilla/iris/wiki/Developer-Workflow)
-* [Communicating with the team](https://github.com/mozilla/iris/wiki/Communicating-with-the-Iris-team)
+*  Communicating with the team - coming soon
