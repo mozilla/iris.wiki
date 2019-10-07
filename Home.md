@@ -29,4 +29,4 @@ To get started in Iris, it is recommended that you fork the repo into your own G
 
 ### Iris for Firefox
 
-We have developed an extensive test suite for Mozilla Firefox that you can view [here](https://github.com/mozilla/iris_firefox). It is a superset of this project and contains both target code and tests for Firefox, on top of the code from this repo. Feel free to work with both, but these projects remain separate to keep the core Iris project generalized for all purposes.
+We have developed an extensive test suite for Mozilla Firefox that you can view [here](https://github.com/mozilla/iris_firefox). It is a superset of this project and contains both target code and tests for Firefox, using the core `moziris` library from this project. Feel free to work with both, but these projects remain separate to keep the core Iris project generalized for all purposes.
