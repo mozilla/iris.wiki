@@ -7,7 +7,7 @@
 * All instructions assume that Git is already installed.
 * Recommended minimum supported screen resolution is 1920 x 1080 for Windows and Linux, default for display (2880 x 1800 for retina Mac and 1440 x 900 for non-retina Mac)
 * **Important:** when running Iris, make sure that you have saved any work that you have open. When Iris is running, it commands all user input, and can interfere with any document or interface that matches a given test.
-
+* **Wayland on Linux:** when running Iris on Linux make sure you're using **GNOME X11** as your desktop environment. This is currently the only desktop environment that has been tested and is supported at this time. 
 <hr>
 
 ## Mac instructions:
