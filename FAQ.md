@@ -12,6 +12,10 @@ A: Currently, a partial solution. Because Iris uses a virtual screen and keyboar
 
 A: Iris is not just a tool that can test web browsers. It can be used to interact with - and test - any software on the desktop. As long as it can be manipulated by user keyboard/mouse, Iris should be able to do so as well.
 
+**Q: Does Iris have OCR support?
+
+A: At installation, you will be asked if you would like to install libraries to enable OCR, which will download and compile the open-source Tesseract project. If you choose *not* to enable OCR, you can still use Iris, but features that search for text on screen will be disabled. 
+
 **Q: Who uses Iris?**
 
 A: Iris was created for use within QA teams at Mozilla as a stand-alone tool, to automate Firefox tests that are currently being performed manually. However, in version 2.0, it has been expanded with extensibility to test any desktop application.
